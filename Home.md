@@ -1,6 +1,6 @@
 ### url www.localhost:8080
 ### TerraiumController
-#### /terraium/getAll (recuperer tous les parametres de terraium)
+#### /terraium/getAll   (recuperer tous les parametres de terraium)
 ``` json
 {
     "code": 0,
@@ -22,7 +22,7 @@
         }]
   }
 ``` 
-#### /terraium/add (ajouter une ligne de parametre au terraium)
+#### /terraium/add    (ajouter une ligne de parametre au terraium)
 ``` json
 {
     "code": 0,
@@ -37,7 +37,7 @@
 }
 
 ``` 
-#### /terraium/update/{id} (modifier une ligne de parametre au terraium)
+#### /terraium/update/{id}    (modifier une ligne de parametre au terraium)
 ``` json
 {
     "code": 0,
@@ -52,7 +52,7 @@
 }
 ```
 
-#### /terraium/delete/{id} (supprime une ligne de parametre au terraium)
+#### /terraium/delete/{id}   (supprime une ligne de parametre au terraium)
 ```json
 {
     "code": 0,
@@ -61,7 +61,7 @@
 }
 ```
 
-#### /terraium/getCurrentParametres (recuperer les lignes des parametres recents）
+#### /terraium/getCurrentParametres   (recuperer les lignes des parametres recents）
 
 ``` json
 
@@ -87,7 +87,7 @@
  ```
 
  
-#### /terraium/temperature/getCurrentTemperaturesVO(recuperer les temperatures recentes, maximal et minimal )
+#### /terraium/temperature/getCurrentTemperaturesVO   (recuperer les temperatures recentes, maximal et minimal)
 
 
  ``` json
@@ -136,7 +136,7 @@
 ```
 
 
-#### /terraium/humidite/getCurrentHumiditesVO(recuperer les humidites recentes, maximal et minimal )
+#### /terraium/humidite/getCurrentHumiditesVO     (recuperer les humidites recentes, maximal et minimal)
 
 ``` json
 {
@@ -184,7 +184,7 @@
 ```
 
 
-#### /terraium/humidite/getCurrentParametresVO(recuperer les donnees de tous les sensors )
+#### /terraium/humidite/getCurrentParametresVO   (recuperer les donnees de tous les sensors )
 
 ``` json
 {
@@ -250,7 +250,7 @@
 }
 ```
 
-#### /terraium/humidite/getCurrentParametresGenereVO(recuperer les donnees de tous les sensors pour les graphes)
+#### /terraium/humidite/getCurrentParametresGenereVO   (recuperer les donnees de tous les sensors pour les graphes)
 
 ``` json
 {
