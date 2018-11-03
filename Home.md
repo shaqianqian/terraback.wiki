@@ -1,5 +1,5 @@
-##url www.localhost:8080
-##TerraiumController
+### url www.localhost:8080
+### TerraiumController
 #### /terraium/getAll (recuperer tous les parametres de terraium)
 ``` json
 {
