@@ -68,6 +68,27 @@ post
             <th>oui</th>
             <th>le debut du temps</th>
             <th>2018-11-01 19:54:09</th>
+        </tr> 
+      <tr>
+            <th>min</th>
+            <th>double</th>
+            <th>oui</th>
+            <th>le min de temperature</th>
+            <th>20</th>
+        </tr>  
+  <tr>
+            <th>max</th>
+            <th>double</th>
+            <th>oui</th>
+            <th>le max de temperature</th>
+            <th>40</th>
+        </tr> 
+  <tr>
+            <th>etat</th>
+            <th>boolean</th>
+            <th>oui</th>
+            <th>l'etat de chauffage, on ou off</th>
+            <th>false</th>
         </tr>       
  
 </table>
