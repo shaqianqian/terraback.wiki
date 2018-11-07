@@ -1,6 +1,12 @@
-### url www.localhost:8080
-### TerraiumController
-#### /terraium/getAll   (recuperer tous les parametres de terraium)
+#### URL  
+/terraium/getAll 
+#### Utilisation 
+recuperer tous les parametres de terraium
+#### Type de request
+get
+#### Parametre de request
+null
+#### exemple de valeurs retournés en JSON
 ``` json
 {
     "code": 0,
@@ -22,7 +28,38 @@
         }]
   }
 ``` 
-#### /terraium/add    (ajouter une ligne de parametre au terraium)
+#### URL  
+/terraium/add   
+#### Utilisation
+ajouter une ligne de parametre au terraium
+#### Type de request
+post
+#### Parametre de request
+<table>
+        <tr>
+            <th>nom de parametre</th>
+            <th>type</th>
+            <th>obligatoire</th>
+            <th>discription</th>
+            <th>exemple</th>
+        </tr>
+        <tr>
+            <th>temperature</th>
+            <th>double</th>
+            <th>oui</th>
+            <th>la temperature qui est recupere par le sensor</th>
+            <th>35</th>
+        </tr>
+         <tr>
+            <th>humidite</th>
+            <th>double</th>
+            <th>oui</th>
+            <th>la humidite qui est recupere par le sensor</th>
+            <th>60</th>
+        </tr>     
+</table>
+
+#### exemple de valeurs retournés en JSON
 ``` json
 {
     "code": 0,
@@ -37,7 +74,46 @@
 }
 
 ``` 
-#### /terraium/update/{id}    (modifier une ligne de parametre au terraium)
+#### URL
+/terraium/update/{id}    
+#### Utilisation 
+modifier une ligne de parametre au terraium
+#### Type de request
+put
+#### Parametre de request
+<table>
+        <tr>
+            <th>nom de parametre</th>
+            <th>type</th>
+            <th>obligatoire</th>
+            <th>discription</th>
+            <th>exemple</th>
+        </tr>
+        <tr>
+            <th>id</th>
+            <th>int</th>
+            <th>oui</th>
+            <th>l'id de la ligne de parametre que vous voulez modifiez</th>
+            <th>2</th>
+        </tr>
+         <tr>
+            <th>temperature</th>
+            <th>double</th>
+            <th>oui</th>
+            <th>la temperature que vous voulez modifiez</th>
+            <th>35</th>
+        </tr> 
+      <tr>
+            <th>humidite</th>
+            <th>double</th>
+            <th>oui</th>
+            <th>la humidite que vous voulez modifier</th>
+            <th>60</th>
+        </tr>  
+ 
+</table>
+
+#### exemple de valeurs retournés en JSON
 ``` json
 {
     "code": 0,
@@ -61,8 +137,33 @@
 }
 ```
 
-#### /terraium/getCurrentParametres   (recuperer les lignes des parametres recents）
+#### URL  
+/terraium/getCurrentParametres   
+#### Utilisation
+recuperer les lignes des parametres recents
+#### Type de request
+delete
+#### Parametre de request
+<table>
+        <tr>
+            <th>nom de parametre</th>
+            <th>type</th>
+            <th>obligatoire</th>
+            <th>discription</th>
+            <th>exemple</th>
+        </tr>
+        <tr>
+            <th>id</th>
+            <th>int</th>
+            <th>oui</th>
+            <th>l'id de la ligne de parametre que vous voulez supprimer</th>
+            <th>2</th>
+        </tr>
+   
+</table>
 
+
+#### exemple de valeurs retournés en JSON
 ``` json
 
 {
