@@ -152,8 +152,10 @@ get
         </tr>
    
 </table>
+
 #### exemple de valeurs retournés en JSON
-```json
+
+``` json
 {
     "code": 0,
     "msg": "reussi",
