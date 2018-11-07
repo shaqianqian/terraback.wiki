@@ -1,6 +1,3 @@
-                             
-### url www.localhost:8080
-
 #### URL  
 /chauffage/getAll  
 #### Utilisation
