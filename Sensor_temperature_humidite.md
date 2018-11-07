@@ -128,7 +128,15 @@ put
 }
 ```
 
-#### /terraium/delete/{id}   (supprime une ligne de parametre au terraium)
+#### URL
+/terraium/delete/{id} 
+#### Utilisation
+supprime une ligne de parametre au terraium
+#### Type de request
+get
+#### Parametre de request
+null
+#### exemple de valeurs retournés en JSON
 ```json
 {
     "code": 0,
@@ -142,7 +150,7 @@ put
 #### Utilisation
 recuperer les lignes des parametres recents
 #### Type de request
-delete
+get
 #### Parametre de request
 <table>
         <tr>
@@ -188,9 +196,13 @@ delete
  ```
 
  
-#### /terraium/temperature/getCurrentTemperaturesVO   (recuperer les temperatures recentes, maximal et minimal)
-
-
+#### URL 
+/terraium/temperature/getCurrentTemperaturesVO   
+#### Utilisation
+recuperer les temperatures recentes, maximal et minimal
+#### Type de request
+get
+#### Parametre de request
  ``` json
 {
     "code": 0,
@@ -236,9 +248,13 @@ delete
 }
 ```
 
-
-#### /terraium/humidite/getCurrentHumiditesVO     (recuperer les humidites recentes, maximal et minimal)
-
+#### URL 
+/terraium/humidite/getCurrentHumiditesVO   
+#### Utilisation
+recuperer les humidites recentes, maximal et minimal
+#### Type de request
+get
+#### Parametre de request
 ``` json
 {
     "code": 0,
@@ -283,10 +299,14 @@ delete
     }
 }
 ```
-
-
-#### /terraium/humidite/getCurrentParametresVO   (recuperer les donnees de tous les sensors )
-
+  
+#### URL 
+/terraium/humidite/getCurrentParametresVO
+#### Utilisation
+recuperer les donnees de tous les sensors 
+#### Type de request
+get
+#### Parametre de request
 ``` json
 {
     "code": 0,
@@ -350,9 +370,13 @@ delete
     }
 }
 ```
-
-#### /terraium/humidite/getCurrentParametresGenereVO   (recuperer les donnees de tous les sensors pour les graphes)
-
+#### URL 
+/terraium/humidite/getCurrentParametresGenereVO 
+#### Utilisation
+recuperer les donnees de tous les sensors pour les graphe
+#### Type de request
+get
+#### Parametre de request
 ``` json
 {
     "code": 0,
