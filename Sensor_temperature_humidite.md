@@ -99,14 +99,14 @@ put
          <tr>
             <th>temperature</th>
             <th>double</th>
-            <th>oui</th>
+            <th>non</th>
             <th>la temperature que vous voulez modifiez</th>
             <th>35</th>
         </tr> 
       <tr>
             <th>humidite</th>
             <th>double</th>
-            <th>oui</th>
+            <th>non</th>
             <th>la humidite que vous voulez modifier</th>
             <th>60</th>
         </tr>  
