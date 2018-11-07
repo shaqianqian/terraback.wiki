@@ -135,23 +135,6 @@ supprime une ligne de parametre au terraium
 #### Type de request
 get
 #### Parametre de request
-null
-#### exemple de valeurs retournés en JSON
-```json
-{
-    "code": 0,
-    "msg": "reussi",
-    "data": "vous avez reussi de supprimer : 22"
-}
-```
-
-#### URL  
-/terraium/getCurrentParametres   
-#### Utilisation
-recuperer les lignes des parametres recents
-#### Type de request
-get
-#### Parametre de request
 <table>
         <tr>
             <th>nom de parametre</th>
@@ -169,8 +152,23 @@ get
         </tr>
    
 </table>
+#### exemple de valeurs retournés en JSON
+```json
+{
+    "code": 0,
+    "msg": "reussi",
+    "data": "vous avez reussi de supprimer : 22"
+}
+```
 
-
+#### URL  
+/terraium/getCurrentParametres   
+#### Utilisation
+recuperer les lignes des parametres recents
+#### Type de request
+get
+#### Parametre de request
+null
 #### exemple de valeurs retournés en JSON
 ``` json
 
