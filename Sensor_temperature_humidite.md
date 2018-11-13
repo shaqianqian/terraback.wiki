@@ -468,7 +468,7 @@ get
 }
 ```
 #### URL 
-/terraium/listSensors/{id}
+/terraium/listSensors
 #### Utilisation
 recuperer la liste de sensor
 #### Type de request
@@ -520,6 +520,7 @@ get
   
   
 </table>
+
 ``` json
 {
     "code": 0,
