@@ -467,3 +467,91 @@ get
     }
 }
 ```
+#### URL 
+/terraium/listSensors/{id}
+#### Utilisation
+recuperer la liste de sensor
+#### Type de request
+get
+#### Parametre de request
+null
+``` json
+{
+    "code": 0,
+    "msg": "reussi",
+    "data": {
+        "sensors": [
+            {
+                "id": 1,
+                "type": "temperature",
+                "symbol": "°C"
+            },
+            {
+                "id": 2,
+                "type": "humidity",
+                "symbol": "%"
+            }
+        ]
+    }
+}
+```
+#### URL 
+/terraium/listSensors/{id}
+#### Utilisation
+recuperer les donnees d'un sensor
+#### Type de request
+get
+#### Parametre de request
+<table>
+        <tr>
+            <th>nom de parametre</th>
+            <th>type</th>
+            <th>obligatoire</th>
+            <th>discription</th>
+            <th>exemple</th>
+        </tr>
+        <tr>
+            <th>id</th>
+            <th>int</th>
+            <th>oui</th>
+            <th>l'id de la ligne de parametre que vous voulez modifiez</th>
+            <th>2</th>
+        </tr>
+  
+  
+</table>
+``` json
+{
+    "code": 0,
+    "msg": "reussi",
+    "data": {
+        "id": 1,
+        "measurments": [
+            {
+                "x": "2018-11-12 23:05:05",
+                "y": 31.54
+            },
+            {
+                "x": "2018-11-12 23:05:10",
+                "y": 30.28
+            },
+            {
+                "x": "2018-11-12 23:05:15",
+                "y": 33.57
+            },
+            {
+                "x": "2018-11-12 23:05:20",
+                "y": 36.09
+            },
+            {
+                "x": "2018-11-12 23:05:25",
+                "y": 32.2
+            },
+            {
+                "x": "2018-11-12 23:05:30",
+                "y": 32.58
+            }
+        ]
+    }
+}
+```
