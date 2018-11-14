@@ -170,7 +170,24 @@ recuperer les lignes des parametres recents
 #### Type de request
 get
 #### Parametre de request
-null
+<table>
+        <tr>
+            <th>nom de parametre</th>
+            <th>type</th>
+            <th>obligatoire</th>
+            <th>discription</th>
+            <th>exemple</th>
+        </tr>
+        <tr>
+            <th>quantite</th>
+            <th>int</th>
+            <th>non</th>
+            <th>vous voulez obtenir combien de donnees ,default est 6</th>
+            <th>10</th>
+        </tr>
+  
+  
+</table>
 #### exemple de valeurs retournés en JSON
 ``` json
 
@@ -202,6 +219,24 @@ null
 recuperer les temperatures recentes, maximal et minimal
 #### Type de request
 get
+<table>
+        <tr>
+            <th>nom de parametre</th>
+            <th>type</th>
+            <th>obligatoire</th>
+            <th>discription</th>
+            <th>exemple</th>
+        </tr>
+        <tr>
+            <th>quantite</th>
+            <th>int</th>
+            <th>non</th>
+            <th>vous voulez obtenir combien de donnees ,default est 6</th>
+            <th>10</th>
+        </tr>
+  
+  
+</table>
 #### Parametre de request
  ``` json
 {
@@ -254,6 +289,24 @@ get
 recuperer les humidites recentes, maximal et minimal
 #### Type de request
 get
+<table>
+        <tr>
+            <th>nom de parametre</th>
+            <th>type</th>
+            <th>obligatoire</th>
+            <th>discription</th>
+            <th>exemple</th>
+        </tr>
+        <tr>
+            <th>quantite</th>
+            <th>int</th>
+            <th>non</th>
+            <th>vous voulez obtenir combien de donnees ,default est 6</th>
+            <th>10</th>
+        </tr>
+  
+  
+</table>
 #### Parametre de request
 ``` json
 {
@@ -306,6 +359,24 @@ get
 recuperer les donnees de tous les sensors 
 #### Type de request
 get
+<table>
+        <tr>
+            <th>nom de parametre</th>
+            <th>type</th>
+            <th>obligatoire</th>
+            <th>discription</th>
+            <th>exemple</th>
+        </tr>
+        <tr>
+            <th>quantite</th>
+            <th>int</th>
+            <th>non</th>
+            <th>vous voulez obtenir combien de donnees ,default est 6</th>
+            <th>10</th>
+        </tr>
+  
+  
+</table>
 #### Parametre de request
 ``` json
 {
@@ -376,6 +447,24 @@ get
 recuperer les donnees de tous les sensors pour les graphe
 #### Type de request
 get
+<table>
+        <tr>
+            <th>nom de parametre</th>
+            <th>type</th>
+            <th>obligatoire</th>
+            <th>discription</th>
+            <th>exemple</th>
+        </tr>
+        <tr>
+            <th>quantite</th>
+            <th>int</th>
+            <th>non</th>
+            <th>vous voulez obtenir combien de donnees ,default est 6</th>
+            <th>10</th>
+        </tr>
+  
+  
+</table>
 #### Parametre de request
 ``` json
 {
