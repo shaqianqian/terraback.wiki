@@ -185,10 +185,10 @@ get
             <th>vous voulez obtenir combien de donnees ,default est 6</th>
             <th>10</th>
         </tr>
-  
-  
+
 </table>
 #### exemple de valeurs retournés en JSON
+
 ``` json
 
 {
