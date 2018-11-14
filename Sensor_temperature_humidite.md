@@ -2,7 +2,7 @@
 <a href="#add">2. ajouter une ligne de parametre au terraium</a>
 <a href="#update">3. modifier une ligne de parametre au terraium</a>
 <a href="#delete">4. supprime une ligne de parametre au terraium</a>
-<a href="#getCurrentParametres">5. recuperer les lignes des parametres recents/a>
+<a href="#getCurrentParametres">5. recuperer les lignes des parametres recents</a>
 
 
 <a name="getAll"></a>
