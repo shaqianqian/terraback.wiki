@@ -134,7 +134,9 @@ put
 supprime une ligne de parametre au terraium
 #### Type de request
 get
-#### Parametre de request
+
+#### Parametres de request
+
 <table>
         <tr>
             <th>nom de parametre</th>
@@ -169,7 +171,9 @@ get
 recuperer les lignes des parametres recents
 #### Type de request
 get
-#### Parametre de request
+
+#### Parametres de request
+
 <table>
         <tr>
             <th>nom de parametre</th>
@@ -187,6 +191,7 @@ get
         </tr>
 
 </table>
+
 #### exemple de valeurs retournés en JSON
 
 ``` json
@@ -219,6 +224,9 @@ get
 recuperer les temperatures recentes, maximal et minimal
 #### Type de request
 get
+
+#### Paramtres de request
+
 <table>
         <tr>
             <th>nom de parametre</th>
@@ -238,7 +246,7 @@ get
   
 </table>
 
-#### Parametre de request
+#### exemple de valeurs retournés en JSON
  ``` json
 {
     "code": 0,
@@ -290,6 +298,8 @@ get
 recuperer les humidites recentes, maximal et minimal
 #### Type de request
 get
+
+#### Parametres de request
 <table>
         <tr>
             <th>nom de parametre</th>
@@ -308,7 +318,9 @@ get
   
   
 </table>
-#### Parametre de request
+
+#### exemple de valeurs retournés en JSON
+
 ``` json
 {
     "code": 0,
@@ -378,7 +390,9 @@ get
   
   
 </table>
+
 #### Parametre de request
+
 ``` json
 {
     "code": 0,
@@ -448,6 +462,8 @@ get
 recuperer les donnees de tous les sensors pour les graphe
 #### Type de request
 get
+
+#### Parametre de request
 <table>
         <tr>
             <th>nom de parametre</th>
@@ -464,9 +480,10 @@ get
             <th>10</th>
         </tr>
   
-  
 </table>
+
 #### Parametre de request
+
 ``` json
 {
     "code": 0,
@@ -563,8 +580,10 @@ get
 recuperer la liste de sensor
 #### Type de request
 get
+
 #### Parametre de request
 null
+
 ``` json
 {
     "code": 0,
