@@ -1,14 +1,14 @@
-<a href="#getAll">1. recuperer tous les parametres de terraium</a>
-<a href="#add">2. ajouter une ligne de parametre au terraium</a>
-<a href="#update">3. modifier une ligne de parametre au terraium</a>
-<a href="#delete">4. supprime une ligne de parametre au terraium</a>
-<a href="#getCurrentParametres">5. recuperer les lignes des parametres recents</a>
-<a href="#getCurrentTemperaturesVO">6. recuperer les temperatures recentes, maximal et minimal</a>
-<a href="#getCurrentHumiditesVO">7. recuperer les humidites recentes, maximal et minimal</a>
-<a href="#getCurrentParametresVO">8. recuperer les donnees de tous les sensors</a>
-<a href="#getCurrentParametresGenereVO">9. recuperer les donnees de tous les sensors pour les graphe</a>
-<a href="#listSensors">10. recuperer la liste de sensor</a>
-<a href="#listSensorsbyid">11. recuperer les donnees d'un sensor </a>
+<a href="#getAll">1. recuperer tous les parametres de terraium</a><br>
+<a href="#add">2. ajouter une ligne de parametre au terraium</a><br>
+<a href="#update">3. modifier une ligne de parametre au terraium</a><br>
+<a href="#delete">4. supprime une ligne de parametre au terraium</a><br>
+<a href="#getCurrentParametres">5. recuperer les lignes des parametres recents</a><br>
+<a href="#getCurrentTemperaturesVO">6. recuperer les temperatures recentes, maximal et minimal</a><br>
+<a href="#getCurrentHumiditesVO">7. recuperer les humidites recentes, maximal et minimal</a><br>
+<a href="#getCurrentParametresVO">8. recuperer les donnees de tous les sensors</a><br>
+<a href="#getCurrentParametresGenereVO">9. recuperer les donnees de tous les sensors pour les graphe</a><br>
+<a href="#listSensors">10. recuperer la liste de sensor</a><br>
+<a href="#listSensorsbyid">11. recuperer les donnees d'un sensor </a><br>
 
 <a name="getAll"></a>
 #### URL  
