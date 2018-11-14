@@ -75,6 +75,7 @@ post
 }
 
 ``` 
+---
 #### URL
 /terraium/update/{id}    
 #### Utilisation 
@@ -128,7 +129,7 @@ put
     }
 }
 ```
-
+---
 #### URL
 /terraium/delete/{id} 
 #### Utilisation
@@ -165,7 +166,7 @@ get
     "data": "vous avez reussi de supprimer : 22"
 }
 ```
-
+---
 #### URL  
 /terraium/getCurrentParametres   
 #### Utilisation
@@ -218,7 +219,7 @@ get
  }
  ```
 
- 
+---
 #### URL 
 /terraium/temperature/getCurrentTemperaturesVO   
 #### Utilisation
@@ -292,7 +293,7 @@ get
     }
 }
 ```
-
+---
 #### URL 
 /terraium/humidite/getCurrentHumiditesVO   
 #### Utilisation
@@ -366,7 +367,7 @@ get
     }
 }
 ```
-  
+---  
 #### URL 
 /terraium/humidite/getCurrentParametresVO
 #### Utilisation
@@ -457,6 +458,7 @@ get
     }
 }
 ```
+---
 #### URL 
 /terraium/humidite/getCurrentParametresGenereVO 
 #### Utilisation
@@ -575,6 +577,7 @@ get
     }
 }
 ```
+---
 #### URL 
 /terraium/listSensors
 #### Utilisation
@@ -605,6 +608,7 @@ null
     }
 }
 ```
+---
 #### URL 
 /terraium/listSensors/{id}
 #### Utilisation
