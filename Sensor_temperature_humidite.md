@@ -3,7 +3,12 @@
 <a href="#update">3. modifier une ligne de parametre au terraium</a>
 <a href="#delete">4. supprime une ligne de parametre au terraium</a>
 <a href="#getCurrentParametres">5. recuperer les lignes des parametres recents</a>
-
+<a href="#getCurrentTemperaturesVO">6. recuperer les temperatures recentes, maximal et minimal</a>
+<a href="#getCurrentHumiditesVO">7. recuperer les humidites recentes, maximal et minimal</a>
+<a href="#getCurrentParametresVO">8. recuperer les donnees de tous les sensors</a>
+<a href="#getCurrentParametresGenereVO">9. recuperer les donnees de tous les sensors pour les graphe</a>
+<a href="#listSensors">10. recuperer la liste de sensor</a>
+<a href="#listSensorsbyid">11. recuperer les donnees d'un sensor </a>
 
 <a name="getAll"></a>
 #### URL  
@@ -241,6 +246,7 @@ get
  ```
 
 ---
+<a name="getCurrentTemperaturesVO"></a>
 #### URL 
 /terraium/temperature/getCurrentTemperaturesVO   
 #### Utilisation
@@ -315,6 +321,9 @@ get
 }
 ```
 ---
+
+<a name="getCurrentHumiditesVO"></a>
+
 #### URL 
 /terraium/humidite/getCurrentHumiditesVO   
 #### Utilisation
@@ -480,6 +489,8 @@ get
 }
 ```
 ---
+<a name="getCurrentParametresGenereVO"></a>
+
 #### URL 
 /terraium/humidite/getCurrentParametresGenereVO 
 #### Utilisation
@@ -599,6 +610,9 @@ get
 }
 ```
 ---
+
+<a name="listSensors"></a>
+
 #### URL 
 /terraium/listSensors
 #### Utilisation
@@ -632,6 +646,9 @@ null
 }
 ```
 ---
+
+<a name="listSensorsbyid"></a>
+
 #### URL 
 /terraium/listSensors/{id}
 #### Utilisation
