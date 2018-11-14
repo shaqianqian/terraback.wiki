@@ -393,7 +393,7 @@ get
   
 </table>
 
-#### Parametre de request
+#### exemple de valeurs retournés en JSON
 
 ``` json
 {
@@ -485,7 +485,7 @@ get
   
 </table>
 
-#### Parametre de request
+#### exemple de valeurs retournés en JSON
 
 ``` json
 {
@@ -588,6 +588,8 @@ get
 #### Parametre de request
 null
 
+#### exemple de valeurs retournés en JSON
+
 ``` json
 {
     "code": 0,
@@ -634,6 +636,8 @@ get
   
   
 </table>
+
+#### exemple de valeurs retournés en JSON
 
 ``` json
 {
