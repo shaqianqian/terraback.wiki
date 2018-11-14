@@ -1,14 +1,14 @@
-<a href="#top">点击我链接到TOP</a>
+<a href="#getAll">1. recuperer tous les parametres de terraium</a>
+<a href="#add">2. ajouter une ligne de parametre au terraium</a>
+<a href="#update">3. modifier une ligne de parametre au terraium</a>
+<a href="#delete">4. supprime une ligne de parametre au terraium</a>
+<a href="#getCurrentParametres">5. recuperer les lignes des parametres recents/a>
 
 
-
-
-
-
-
-<a name="top">
+<a name="getAll"></a>
 #### URL  
 /terraium/getAll 
+
 #### Utilisation 
 recuperer tous les parametres de terraium
 #### Type de request
@@ -37,8 +37,10 @@ null
         }]
   }
 ``` 
-</a>
+
 ---
+<a name="add"></a>
+
 #### URL  
 /terraium/add   
 #### Utilisation
@@ -46,6 +48,7 @@ ajouter une ligne de parametre au terraium
 #### Type de request
 post
 #### Parametre de request
+
 <table>
         <tr>
             <th>nom de parametre</th>
@@ -85,7 +88,11 @@ post
 }
 
 ``` 
+
+
 ---
+<a name="update"></a>
+
 #### URL
 /terraium/update/{id}    
 #### Utilisation 
@@ -140,6 +147,8 @@ put
 }
 ```
 ---
+<a name="delete"></a>
+
 #### URL
 /terraium/delete/{id} 
 #### Utilisation
@@ -177,6 +186,8 @@ get
 }
 ```
 ---
+<a name="getCurrentParametres"></a>
+
 #### URL  
 /terraium/getCurrentParametres   
 #### Utilisation
