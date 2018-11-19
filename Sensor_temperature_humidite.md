@@ -1,8 +1,8 @@
 <a name="top"></a>
-<a href="#getAll">1. recuperer tous les parametres de terraium</a><br>
-<a href="#add">2. ajouter une ligne de parametre au terraium</a><br>
-<a href="#update">3. modifier une ligne de parametre au terraium</a><br>
-<a href="#delete">4. supprime une ligne de parametre au terraium</a><br>
+<a href="#getAll">1. recuperer tous les parametres de terrarium</a><br>
+<a href="#add">2. ajouter une ligne de parametre au terrarium</a><br>
+<a href="#update">3. modifier une ligne de parametre au terrarium</a><br>
+<a href="#delete">4. supprime une ligne de parametre au terrarium</a><br>
 <a href="#getCurrentParametres">5. recuperer les lignes des parametres recents</a><br>
 <a href="#getCurrentTemperaturesVO">6. recuperer les temperatures recentes, maximal et minimal</a><br>
 <a href="#getCurrentHumiditesVO">7. recuperer les humidites recentes, maximal et minimal</a><br>
@@ -13,10 +13,10 @@
 
 <a name="getAll"></a>
 #### URL  
-/terraium/getAll 
+/terrarium/getAll 
 
 #### Utilisation 
-recuperer tous les parametres de terraium
+recuperer tous les parametres de terrarium
 #### Type de request
 get
 #### Parametre de request
@@ -49,9 +49,9 @@ null
 <a name="add"></a>
 
 #### URL  
-/terraium/add   
+/terrarium/add   
 #### Utilisation
-ajouter une ligne de parametre au terraium
+ajouter une ligne de parametre au terrarium
 #### Type de request
 post
 #### Parametre de request
@@ -102,9 +102,9 @@ post
 <a name="update"></a>
 
 #### URL
-/terraium/update/{id}    
+/terrarium/update/{id}    
 #### Utilisation 
-modifier une ligne de parametre au terraium
+modifier une ligne de parametre au terrarium
 #### Type de request
 put
 #### Parametre de request
@@ -160,9 +160,9 @@ put
 <a name="delete"></a>
 
 #### URL
-/terraium/delete/{id} 
+/terrarium/delete/{id} 
 #### Utilisation
-supprime une ligne de parametre au terraium
+supprime une ligne de parametre au terrarium
 #### Type de request
 get
 
@@ -201,7 +201,7 @@ get
 <a name="getCurrentParametres"></a>
 
 #### URL  
-/terraium/getCurrentParametres   
+/terrarium/getCurrentParametres   
 #### Utilisation
 recuperer les lignes des parametres recents
 #### Type de request
@@ -256,7 +256,7 @@ get
 ---
 <a name="getCurrentTemperaturesVO"></a>
 #### URL 
-/terraium/temperature/getCurrentTemperaturesVO   
+/terrarium/temperature/getCurrentTemperaturesVO   
 #### Utilisation
 recuperer les temperatures recentes, maximal et minimal
 #### Type de request
@@ -335,7 +335,7 @@ get
 <a name="getCurrentHumiditesVO"></a>
 
 #### URL 
-/terraium/humidite/getCurrentHumiditesVO   
+/terrarium/humidite/getCurrentHumiditesVO   
 #### Utilisation
 recuperer les humidites recentes, maximal et minimal
 #### Type de request
@@ -411,7 +411,7 @@ get
 
 ---  
 #### URL 
-/terraium/humidite/getCurrentParametresVO
+/terrarium/humidite/getCurrentParametresVO
 #### Utilisation
 recuperer les donnees de tous les sensors 
 #### Type de request
@@ -506,7 +506,7 @@ get
 <a name="getCurrentParametresGenereVO"></a>
 
 #### URL 
-/terraium/humidite/getCurrentParametresGenereVO 
+/terrarium/humidite/getCurrentParametresGenereVO 
 #### Utilisation
 recuperer les donnees de tous les sensors pour les graphe
 #### Type de request
@@ -630,7 +630,7 @@ get
 <a name="listSensors"></a>
 
 #### URL 
-/terraium/listSensors
+/terrarium/listSensors
 #### Utilisation
 recuperer la liste de sensor
 #### Type de request
@@ -666,7 +666,7 @@ null
 <a name="listSensorsbyid"></a>
 
 #### URL 
-/terraium/listSensors/{id}
+/terrarium/listSensors/{id}
 #### Utilisation
 recuperer les donnees d'un sensor
 #### Type de request
