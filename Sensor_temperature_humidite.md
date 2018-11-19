@@ -256,7 +256,7 @@ get
 ---
 <a name="getCurrentTemperaturesVO"></a>
 #### URL 
-/terrarium/temperature/getCurrentTemperaturesVO   
+/terrarium/temperature/getCurrentTemperaturesVO 
 #### Utilisation
 recuperer les temperatures recentes, maximal et minimal
 #### Type de request
