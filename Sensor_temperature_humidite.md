@@ -411,7 +411,7 @@ get
 
 ---  
 #### URL 
-/terrarium/humidite/getCurrentParametresVO
+/terrarium/getCurrentParametresVO
 #### Utilisation
 recuperer les donnees de tous les sensors 
 #### Type de request
@@ -506,7 +506,7 @@ get
 <a name="getCurrentParametresGenereVO"></a>
 
 #### URL 
-/terrarium/humidite/getCurrentParametresGenereVO 
+/terrarium/getCurrentParametresGenereVO 
 #### Utilisation
 recuperer les donnees de tous les sensors pour les graphe
 #### Type de request
