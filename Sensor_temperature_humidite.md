@@ -3,13 +3,10 @@
 <a href="#add">2. ajouter une ligne de parametre au terrarium</a><br>
 <a href="#update">3. modifier une ligne de parametre au terrarium</a><br>
 <a href="#delete">4. supprime une ligne de parametre au terrarium</a><br>
-<a href="#getCurrentParametres">5. recuperer les lignes des parametres recents</a><br>
-<a href="#getCurrentTemperaturesVO">6. recuperer les temperatures recentes, maximal et minimal</a><br>
-<a href="#getCurrentHumiditesVO">7. recuperer les humidites recentes, maximal et minimal</a><br>
-<a href="#getCurrentParametresVO">8. recuperer les donnees de tous les sensors</a><br>
-<a href="#getCurrentParametresGenereVO">9. recuperer les donnees de tous les sensors pour les graphe</a><br>
-<a href="#listSensors">10. recuperer la liste de sensor</a><br>
-<a href="#listSensorsbyid">11. recuperer les donnees d'un sensor </a><br>
+<a href="#getCurrentTemperaturesVO">5. recuperer les temperatures recentes, maximal et minimal</a><br>
+<a href="#getCurrentHumiditesVO">6. recuperer les humidites recentes, maximal et minimal</a><br>
+<a href="#getParametres">7. recuperer les donnees de tous les sensors pour les graphe</a><br>
+<a href="#getParametresbyid">8. recuperer les donnees d'un sensor </a><br>
 
 <a name="getAll"></a>
 #### URL  
@@ -198,62 +195,7 @@ get
 <a href="#top">comme back to catalogue</a><br>
 
 ---
-<a name="getCurrentParametres"></a>
 
-#### URL  
-/terrarium/getCurrentParametres   
-#### Utilisation
-recuperer les lignes des parametres recents
-#### Type de request
-get
-
-#### Parametres de request
-
-<table>
-        <tr>
-            <th>nom de parametre</th>
-            <th>type</th>
-            <th>obligatoire</th>
-            <th>discription</th>
-            <th>exemple</th>
-        </tr>
-        <tr>
-            <th>quantite</th>
-            <th>int</th>
-            <th>non</th>
-            <th>vous voulez obtenir combien de donnees ,default est 6</th>
-            <th>10</th>
-        </tr>
-
-</table>
-
-#### exemple de valeurs retournés en JSON
-
-``` json
-
-{
-    "code": 0,
-    "msg": "reussi",
-    "data": [
-        {
-            "id": 20,
-            "temperature": 36.06,
-            "humidite": 51.64,
-            "createTime": "2018-11-01 19:55:24",
-            "updateTime": "2018-11-01 19:55:24"
-        },
-        {
-            "id": 19,
-            "temperature": 35.5,
-            "humidite": 88.81,
-            "createTime": "2018-11-01 19:55:19",
-            "updateTime": "2018-11-01 19:55:19"
-        }]
- }
- ```
-<a href="#top">comme back to catalogue</a><br>
-
----
 <a name="getCurrentTemperaturesVO"></a>
 #### URL 
 /terrarium/temperature/getCurrentTemperaturesVO 
@@ -410,103 +352,10 @@ get
 <a href="#top">comme back to catalogue</a><br>
 
 ---  
-#### URL 
-/terrarium/getCurrentParametresVO
-#### Utilisation
-recuperer les donnees de tous les sensors 
-#### Type de request
-get
-<table>
-        <tr>
-            <th>nom de parametre</th>
-            <th>type</th>
-            <th>obligatoire</th>
-            <th>discription</th>
-            <th>exemple</th>
-        </tr>
-        <tr>
-            <th>quantite</th>
-            <th>int</th>
-            <th>non</th>
-            <th>vous voulez obtenir combien de donnees ,default est 6</th>
-            <th>10</th>
-        </tr>
-  
-  
-</table>
-
-#### exemple de valeurs retournés en JSON
-
-``` json
-{
-    "code": 0,
-    "msg": "reussi",
-    "data": {
-        "sensors": [
-            {
-                "type": "temperature",
-                "symbol": "°C",
-                "name": "Temperature",
-                "id": 1,
-                "max": {
-                    "value": 36.06,
-                    "time": "2018-11-01 19:55:24"
-                },
-                "min": {
-                    "value": 33,
-                    "time": "2018-11-01 19:55:09"
-                },
-                "values": [
-                    {
-                        "value": 33.22,
-                        "time": "2018-11-01 19:54:59"
-                    },
-                    {
-                        "value": 35.97,
-                        "time": "2018-11-01 19:55:04"
-                    },
-                    {
-                        "value": 33,
-                        "time": "2018-11-01 19:55:09"
-                    },
-                ]
-            },
-            {
-                "type": "humidite",
-                "symbol": "%",
-                "name": "Humidite",
-                "id": 2,
-                "max": {
-                    "value": 89.59,
-                    "time": "2018-11-01 19:55:09"
-                },
-                "min": {
-                    "value": 51.64,
-                    "time": "2018-11-01 19:55:24"
-                },
-                "values": [
-                    {
-                        "value": 57.8,
-                        "time": "2018-11-01 19:54:59"
-                    },
-                    {
-                        "value": 76.67,
-                        "time": "2018-11-01 19:55:04"
-                    },
-            
-                ]
-            }
-        ]
-    }
-}
-```
-<a href="#top">comme back to catalogue</a><br>
-
----
-<a name="getCurrentParametresGenereVO"></a>
+<a name="getParametres"></a>
 
 #### URL 
-/terrarium/getCurrentParametresGenereVO 
+/terrarium/getParametres 
 #### Utilisation
 recuperer les donnees de tous les sensors pour les graphe
 #### Type de request
@@ -540,82 +389,68 @@ get
     "data": {
         "sensors": [
             {
-                "type": "temperature",
-                "symbol": "°C",
-                "name": "Temperature",
                 "id": 1,
-                "max": {
-                    "y": 36.06,
-                    "x": "2018-11-01 19:55:24"
-                },
-                "min": {
-                    "y": 33,
-                    "x": "2018-11-01 19:55:09"
-                },
+                "name": "Temperature",
+                "symbol": "°C",
+                "isProg": "true",
+                "isOn": "true",
                 "values": [
                     {
-                        "y": 33.22,
-                        "x": "2018-11-01 19:54:59"
+                        "y": 30.12,
+                        "t": "2018-11-20 22:22:10"
                     },
                     {
-                        "y": 35.97,
-                        "x": "2018-11-01 19:55:04"
+                        "y": 32.89,
+                        "t": "2018-11-20 22:22:15"
                     },
                     {
-                        "y": 33,
-                        "x": "2018-11-01 19:55:09"
+                        "y": 34.41,
+                        "t": "2018-11-20 22:22:20"
                     },
                     {
-                        "y": 35.89,
-                        "x": "2018-11-01 19:55:14"
+                        "y": 33.97,
+                        "t": "2018-11-20 22:22:25"
                     },
                     {
-                        "y": 35.5,
-                        "x": "2018-11-01 19:55:19"
+                        "y": 34.73,
+                        "t": "2018-11-20 22:22:30"
                     },
                     {
-                        "y": 36.06,
-                        "x": "2018-11-01 19:55:24"
+                        "y": 40,
+                        "t": "2018-11-21 15:22:30"
                     }
                 ]
             },
             {
-                "type": "humidite",
-                "symbol": "%",
-                "name": "Humidite",
                 "id": 2,
-                "max": {
-                    "y": 89.59,
-                    "x": "2018-11-01 19:55:09"
-                },
-                "min": {
-                    "y": 51.64,
-                    "x": "2018-11-01 19:55:24"
-                },
+                "name": "Humidite",
+                "symbol": "%",
+                "isProg": "true",
+                "isOn": "true",
                 "values": [
                     {
-                        "y": 57.8,
-                        "x": "2018-11-01 19:54:59"
+                        "y": 52.36,
+                        "t": "2018-11-20 22:22:10"
                     },
                     {
-                        "y": 76.67,
-                        "x": "2018-11-01 19:55:04"
+                        "y": 65.1,
+                        "t": "2018-11-20 22:22:15"
                     },
                     {
-                        "y": 89.59,
-                        "x": "2018-11-01 19:55:09"
+                        "y": 52.23,
+                        "t": "2018-11-20 22:22:20"
                     },
                     {
-                        "y": 87.05,
-                        "x": "2018-11-01 19:55:14"
+                        "y": 98.62,
+                        "t": "2018-11-20 22:22:25"
                     },
                     {
-                        "y": 88.81,
-                        "x": "2018-11-01 19:55:19"
+                        "y": 53.49,
+                        "t": "2018-11-20 22:22:30"
                     },
                     {
-                        "y": 51.64,
-                        "x": "2018-11-01 19:55:24"
+                        "y": 78,
+                        "t": "2018-11-21 15:22:30"
                     }
                 ]
             }
@@ -627,46 +462,10 @@ get
 
 ---
 
-<a name="listSensors"></a>
-
-#### URL 
-/terrarium/listSensors
-#### Utilisation
-recuperer la liste de sensor
-#### Type de request
-get
-
-#### Parametre de request
-null
-
-#### exemple de valeurs retournés en JSON
-
-``` json
-{
-    "code": 0,
-    "msg": "reussi",
-    "data": {
-        "sensors": [
-            {
-                "id": 1,
-                "type": "temperature",
-                "symbol": "°C"
-            },
-            {
-                "id": 2,
-                "type": "humidity",
-                "symbol": "%"
-            }
-        ]
-    }
-}
-```
----
-
 <a name="listSensorsbyid"></a>
 
 #### URL 
-/terrarium/listSensors/{id}
+/terrarium/getParametres/{id}
 #### Utilisation
 recuperer les donnees d'un sensor
 #### Type de request
@@ -707,30 +506,30 @@ get
     "msg": "reussi",
     "data": {
         "id": 1,
-        "measurments": [
+        "values": [
             {
-                "x": "2018-11-12 23:05:05",
-                "y": 31.54
+                "y": 30.12,
+                "t": "2018-11-20 22:22:10"
             },
             {
-                "x": "2018-11-12 23:05:10",
-                "y": 30.28
+                "y": 32.89,
+                "t": "2018-11-20 22:22:15"
             },
             {
-                "x": "2018-11-12 23:05:15",
-                "y": 33.57
+                "y": 34.41,
+                "t": "2018-11-20 22:22:20"
             },
             {
-                "x": "2018-11-12 23:05:20",
-                "y": 36.09
+                "y": 33.97,
+                "t": "2018-11-20 22:22:25"
             },
             {
-                "x": "2018-11-12 23:05:25",
-                "y": 32.2
+                "y": 34.73,
+                "t": "2018-11-20 22:22:30"
             },
             {
-                "x": "2018-11-12 23:05:30",
-                "y": 32.58
+                "y": 40,
+                "t": "2018-11-21 15:22:30"
             }
         ]
     }
