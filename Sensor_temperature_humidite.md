@@ -462,7 +462,7 @@ get
 
 ---
 
-<a name="listSensorsbyid"></a>
+<a name="getParametresbyid"></a>
 
 #### URL 
 /terrarium/getParametres/{id}
