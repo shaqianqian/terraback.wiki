@@ -125,28 +125,31 @@ post
             <th>
 
 ``` json
- [
-  {"max":46,
-      "min":42,
-      "moisDebut":4,
+ 	[{ "moisDebut":10,
       "moisFin":12,
-      "heureDebut":5,
-      "heureFin":20
-  },{"max":40,
-      "min":30,
-      "moisDebut":1,
-      "moisFin":3,
-      "heureDebut":5,
-      "heureFin":10},
- {"max":40,
-      "min":30,
-      "moisDebut":11,
-      "moisFin":12,
-      "heureDebut":15,
-      "heureFin":20
+      "heureDebut":21,
+      "heureFin":23
 		
- }
-]
+	},
+	{ "moisDebut":10,
+      "moisFin":12,
+      "heureDebut":5,
+      "heureFin":7
+		
+	},
+	{ "moisDebut":6,
+      "moisFin":9,
+      "heureDebut":5,
+      "heureFin":6
+		
+	},
+	{ "moisDebut":6,
+      "moisFin":9,
+      "heureDebut":7,
+      "heureFin":15
+		
+	}
+	]
 ``` 
 </th></tr>
        
@@ -161,31 +164,32 @@ post
     "msg": "reussi",
     "data": [
         {
-            "id": 38,
-            "moisDebut": 11,
-            "moisFin": 12,
-            "heureDebut": 15,
-            "heureFin": 20,
-            "min": 30,
-            "max": 40
+            "id": 8,
+            "moisDebut": 6,
+            "moisFin": 9,
+            "heureDebut": 7,
+            "heureFin": 15
         },
         {
-            "id": 37,
-            "moisDebut": 1,
-            "moisFin": 3,
+            "id": 7,
+            "moisDebut": 6,
+            "moisFin": 9,
             "heureDebut": 5,
-            "heureFin": 10,
-            "min": 30,
-            "max": 40
+            "heureFin": 6
         },
         {
-            "id": 36,
-            "moisDebut": 4,
+            "id": 6,
+            "moisDebut": 10,
             "moisFin": 12,
             "heureDebut": 5,
-            "heureFin": 20,
-            "min": 42,
-            "max": 46
+            "heureFin": 7
+        },
+        {
+            "id": 5,
+            "moisDebut": 10,
+            "moisFin": 12,
+            "heureDebut": 21,
+            "heureFin": 23
         }
     ]
 }
