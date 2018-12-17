@@ -241,7 +241,7 @@ post
             <th>boolean</th>
             <th>oui</th>
             <th>Le facon de controller le lumiere, manuellement ou programmblement</th>
-            <th>oui</th>
+            <th>true</th>
         </tr>
   
 </table>
@@ -283,7 +283,7 @@ post
             <th>boolean</th>
             <th>oui</th>
             <th>l'etat de lumiere quand il est controle manuellement</th>
-            <th>oui</th>
+            <th>true</th>
         </tr>
   
 </table>
