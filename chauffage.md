@@ -248,7 +248,7 @@ post
             <th>boolean</th>
             <th>oui</th>
             <th>Le facon de controller le chauffage, manuellement ou programmblement</th>
-            <th>oui</th>
+            <th>true</th>
         </tr>
   
 </table>
@@ -290,7 +290,7 @@ post
             <th>boolean</th>
             <th>oui</th>
             <th>l'etat de chauffage quand il est controle manuellement</th>
-            <th>oui</th>
+            <th>true</th>
         </tr>
   
 </table>
