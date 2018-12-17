@@ -187,4 +187,25 @@ post
     ]
 }
 ``` 
+#### URL  
+/terrarium/chauffage/getEtatChauffage
+#### Utilisation
+recuperer tous les etats et le facon d'etre controle de chauffage
+#### Type de request
+get
+#### Parametre de request
+null
+#### exemple de valeurs retournés en JSON
+``` json
+{
+    "code": 0,
+    "msg": "reussi",
+    "data": {
+        "id": 2,
+        "type": "chauffage",
+        "etat": true,
+        "prog": false
+    }
+}
+``` 
 
