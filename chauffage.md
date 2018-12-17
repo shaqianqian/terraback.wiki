@@ -43,7 +43,7 @@ null
 }
 ``` 
 #### URL  
-/terraium/add   
+/terraium/chauffage/add   
 #### Utilisation
 ajouter une ligne de parametre au chauffage
 #### Type de request
@@ -63,14 +63,20 @@ post
             <th>Json</th>
             <th>oui</th>
             <th>Object de chauffage</th>
-            <th>  {
-            "moisDebut": 11,
-            "moisFin": 12,
-            "heureDebut": 10,
-            "heureFin": 20,
-            "min": 30,
-            "max": 40
-  }</tr>
+            <th> 
+
+``` json
+
+{
+   "max":46,
+   "min":42,
+   "moisDebut":4,
+   "moisFin":12,
+   "heureDebut":5,
+   "heureFin":20
+}
+``` 
+</tr>
        
 </table>
 
@@ -90,6 +96,95 @@ post
         "min": 30,
         "max": 40
     }
+}
+``` 
+#### URL  
+/terraium/UpdateAll
+#### Utilisation
+ajouter une ligne de parametre au chauffage
+#### Type de request
+post
+#### Parametre de request
+
+<table>
+        <tr>
+            <th>nom de parametre</th>
+            <th>type</th>
+            <th>obligatoire</th>
+            <th>discription</th>
+            <th>exemple</th>
+        </tr>
+        <tr>
+            <th> List "Chauffage" </th>
+            <th>Json</th>
+            <th>oui</th>
+            <th>Object de chauffage</th>
+            <th>
+
+``` json
+ [
+  {"max":46,
+      "min":42,
+      "moisDebut":4,
+      "moisFin":12,
+      "heureDebut":5,
+      "heureFin":20
+  },{"max":40,
+      "min":30,
+      "moisDebut":1,
+      "moisFin":3,
+      "heureDebut":5,
+      "heureFin":10},
+ {"max":40,
+      "min":30,
+      "moisDebut":11,
+      "moisFin":12,
+      "heureDebut":15,
+      "heureFin":20
+		
+ }
+]
+``` 
+</th></tr>
+       
+</table>
+
+
+
+#### exemple de valeurs retournés en JSON
+``` json
+{
+    "code": 0,
+    "msg": "reussi",
+    "data": [
+        {
+            "id": 38,
+            "moisDebut": 11,
+            "moisFin": 12,
+            "heureDebut": 15,
+            "heureFin": 20,
+            "min": 30,
+            "max": 40
+        },
+        {
+            "id": 37,
+            "moisDebut": 1,
+            "moisFin": 3,
+            "heureDebut": 5,
+            "heureFin": 10,
+            "min": 30,
+            "max": 40
+        },
+        {
+            "id": 36,
+            "moisDebut": 4,
+            "moisFin": 12,
+            "heureDebut": 5,
+            "heureFin": 20,
+            "min": 42,
+            "max": 46
+        }
+    ]
 }
 ``` 
 
