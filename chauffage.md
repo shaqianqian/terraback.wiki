@@ -209,3 +209,24 @@ null
 }
 ``` 
 
+#### URL  
+/terrarium/chauffage/changeControleInterrupteur
+#### Utilisation
+changer le facon de controler le chauffage(manuellement ou programmablement)
+#### Type de request
+post
+#### Parametre de request
+boolean
+#### exemple de valeurs retournés en JSON
+``` json
+{
+    "code": 0,
+    "msg": "reussi",
+    "data": {
+        "id": 2,
+        "type": "chauffage",
+        "etat": true,
+        "prog": false
+    }
+}
+``` 
