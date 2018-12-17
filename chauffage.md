@@ -216,7 +216,25 @@ changer le facon de controler le chauffage(manuellement ou programmablement)
 #### Type de request
 post
 #### Parametre de request
-boolean isProg
+<table>
+        <tr>
+            <th>nom de parametre</th>
+            <th>type</th>
+            <th>obligatoire</th>
+            <th>discription</th>
+            <th>exemple</th>
+        </tr>
+        <tr>
+            <th>isProg</th>
+            <th>boolean</th>
+            <th>oui</th>
+            <th>Le facon de controller le chauffage, manuellement ou programmblement</th>
+            <th>oui</th>
+        </tr>
+  
+</table>
+
+
 #### exemple de valeurs retournés en JSON
 ``` json
 {
@@ -238,7 +256,25 @@ change l'etat de chauffage quand il est controle manuellement
 #### Type de request
 post
 #### Parametre de request
-boolean etat
+<table>
+        <tr>
+            <th>nom de parametre</th>
+            <th>type</th>
+            <th>obligatoire</th>
+            <th>discription</th>
+            <th>exemple</th>
+        </tr>
+        <tr>
+            <th>etat</th>
+            <th>boolean</th>
+            <th>oui</th>
+            <th>l'etat de chauffage quand il est controle manuellement</th>
+            <th>oui</th>
+        </tr>
+  
+</table>
+
+
 #### exemple de valeurs retournés en JSON
 ``` json
 {
