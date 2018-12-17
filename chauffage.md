@@ -1,5 +1,5 @@
 #### URL  
-/chauffage/getAll  
+/terrarium/chauffage/getAll  
 #### Utilisation
 recuperer tous les parametres de chauffage
 #### Type de request
@@ -13,28 +13,31 @@ null
     "msg": "reussi",
     "data": [
         {
-            "id": 35, 
-            "dateDebut": "2018-11-01 19:54:09",
-            "dateFin": "2018-11-20 19:54:09",
-            "min": 25,
-            "max": 38,
-            "etat": false
+            "id": 30,
+            "moisDebut": 11,
+            "moisFin": 12,
+            "heureDebut": 15,
+            "heureFin": 20,
+            "min": 30,
+            "max": 40
         },
         {
-            "id": 36,
-            "dateDebut": "2018-10-01 18:54:09",
-            "dateFin": "2018-02-20 19:54:09",
-            "min": 26,
-            "max": 38,
-            "etat": true
+            "id": 29,
+            "moisDebut": 1,
+            "moisFin": 3,
+            "heureDebut": 5,
+            "heureFin": 10,
+            "min": 30,
+            "max": 40
         },
         {
-            "id": 37,
-            "dateDebut": "2018-11-01 19:54:09",
-            "dateFin": "2018-11-20 19:54:09",
-            "min": 2,
-            "max": 38,
-            "etat": true
+            "id": 28,
+            "moisDebut": 4,
+            "moisFin": 12,
+            "heureDebut": 5,
+            "heureFin": 20,
+            "min": 42,
+            "max": 46
         }
     ]
 }
@@ -56,41 +59,19 @@ post
             <th>exemple</th>
         </tr>
         <tr>
-            <th>dateDebut</th>
-            <th>String</th>
+            <th>Chauffage</th>
+            <th>Json</th>
             <th>oui</th>
-            <th>le debut du temps</th>
-            <th>2018-11-01 19:54:09</th>
-        </tr>
-         <tr>
-            <th>dateDebut</th>
-            <th>String</th>
-            <th>oui</th>
-            <th>le debut du temps</th>
-            <th>2018-11-01 19:54:09</th>
-        </tr> 
-      <tr>
-            <th>min</th>
-            <th>double</th>
-            <th>oui</th>
-            <th>le min de temperature</th>
-            <th>20</th>
-        </tr>  
-  <tr>
-            <th>max</th>
-            <th>double</th>
-            <th>oui</th>
-            <th>le max de temperature</th>
-            <th>40</th>
-        </tr> 
-  <tr>
-            <th>etat</th>
-            <th>boolean</th>
-            <th>oui</th>
-            <th>l'etat de chauffage, on ou off</th>
-            <th>false</th>
-        </tr>       
- 
+            <th>Object de chauffage</th>
+            <th>  {
+            "moisDebut": 11,
+            "moisFin": 12,
+            "heureDebut": 10,
+            "heureFin": 20,
+            "min": 30,
+            "max": 40
+  }</tr>
+       
 </table>
 
 
@@ -101,13 +82,14 @@ post
     "code": 0,
     "msg": "reussi",
     "data": {
-        "id": 21,
-        "temperature": 28,
-        "humidite": 70,
-        "createTime": "2018-11-02 16:26:25",
-        "updateTime": "2018-11-02 16:26:25"
+        "id": 35,
+        "moisDebut": 11,
+        "moisFin": 12,
+        "heureDebut": 10,
+        "heureFin": 20,
+        "min": 30,
+        "max": 40
     }
 }
-
 ``` 
 
