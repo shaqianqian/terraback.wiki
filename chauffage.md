@@ -216,7 +216,29 @@ changer le facon de controler le chauffage(manuellement ou programmablement)
 #### Type de request
 post
 #### Parametre de request
-boolean
+boolean isProg
+#### exemple de valeurs retournés en JSON
+``` json
+{
+    "code": 0,
+    "msg": "reussi",
+    "data": {
+        "id": 2,
+        "type": "chauffage",
+        "etat": true,
+        "prog": false
+    }
+}
+``` 
+
+#### URL  
+/terrarium/chauffage/changeEtatInterrupteurManuellement
+#### Utilisation
+change l'etat de chauffage quand il est controle manuellement
+#### Type de request
+post
+#### Parametre de request
+boolean etat
 #### exemple de valeurs retournés en JSON
 ``` json
 {
