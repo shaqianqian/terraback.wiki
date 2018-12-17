@@ -283,7 +283,7 @@ post
     "data": {
         "id": 2,
         "type": "chauffage",
-        "etat": true,
+        "etat": false,
         "prog": false
     }
 }
