@@ -1,3 +1,12 @@
+<a name="top"></a>
+<a href="#getAll">1. recuperer tous les parametres de chauffage</a><br>
+<a href="#add">2. ajouter une ligne de parametre au chauffage</a><br>
+<a href="#UpdateAll">3. modifier tous les parametres de chauffage</a><br>
+<a href="#getEtatChauffage">4. recuperer l'etats et le facon d'etre controle de chauffage</a><br>
+<a href="#changeControleInterrupteur">5. changer le facon de controler le chauffage(manuellement ou programmablement)</a><br>
+<a href="#changeEtatInterrupteurManuellement">6. change l'etat de chauffage quand il est controle manuellement</a><br>
+
+<a name="getAll"></a>
 #### URL  
 /terrarium/chauffage/getAll  
 #### Utilisation
@@ -42,6 +51,9 @@ null
     ]
 }
 ``` 
+
+<a name="add"></a>
+
 #### URL  
 /terraium/chauffage/add   
 #### Utilisation
@@ -98,10 +110,12 @@ post
     }
 }
 ``` 
+<a name="updateAll"></a>
+
 #### URL  
 /terraium/UpdateAll
 #### Utilisation
-ajouter une ligne de parametre au chauffage
+modifier tous les parametres de chauffage
 #### Type de request
 post
 #### Parametre de request
@@ -187,10 +201,13 @@ post
     ]
 }
 ``` 
+
+<a name="getEtatChauffage"></a>
+
 #### URL  
 /terrarium/chauffage/getEtatChauffage
 #### Utilisation
-recuperer tous les etats et le facon d'etre controle de chauffage
+recuperer l'etats et le facon d'etre controle de chauffage
 #### Type de request
 get
 #### Parametre de request
@@ -208,6 +225,8 @@ null
     }
 }
 ``` 
+
+<a name="changeControleInterrupteur"></a>
 
 #### URL  
 /terrarium/chauffage/changeControleInterrupteur
@@ -248,6 +267,8 @@ post
     }
 }
 ``` 
+
+<a name="changeEtatInterrupteurManuellement"></a>
 
 #### URL  
 /terrarium/chauffage/changeEtatInterrupteurManuellement
