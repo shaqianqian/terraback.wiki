@@ -49,7 +49,7 @@ null
 <a name="add"></a>
 
 #### URL  
-/terraium/lumiere/add   
+/terrarium/lumiere/add   
 #### Utilisation
 ajouter une ligne de parametre au lumiere
 #### Type de request
@@ -102,7 +102,7 @@ post
 <a name="updateAll"></a>
 
 #### URL  
-/terraium/chauffage/UpdateAll
+/terrarium/chauffage/UpdateAll
 #### Utilisation
 modifier tous les parametres de lumiere
 #### Type de request
