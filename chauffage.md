@@ -55,7 +55,7 @@ null
 <a name="add"></a>
 
 #### URL  
-/terraium/chauffage/add   
+/terrarium/chauffage/add   
 #### Utilisation
 ajouter une ligne de parametre au chauffage
 #### Type de request
@@ -113,7 +113,7 @@ post
 <a name="updateAll"></a>
 
 #### URL  
-/terraium/chauffage/UpdateAll
+/terrarium/chauffage/UpdateAll
 #### Utilisation
 modifier tous les parametres de chauffage
 #### Type de request
