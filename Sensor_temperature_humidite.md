@@ -720,6 +720,7 @@ null
 
 #### URL 
 /terrarium/getTemperaturesUneSemaine
+/terrarium/getParametresUneSemaine/1
 #### Utilisation
 recuperer les donnes de temperature d'une semaine
 #### Type de request
@@ -791,6 +792,7 @@ null
 
 #### URL 
 /terrarium/getHumiditeUneSemaine
+/terrarium/getParametresUneSemaine/2
 #### Utilisation
 recuperer les donnes de humidite d'une semaine
 #### Type de request
@@ -986,6 +988,7 @@ null
 
 #### URL 
 /terrarium/getTemperaturesUnMois
+/terrarium/getParametresUnMois/1
 #### Utilisation
 recuperer les donnes de temperature d'un mois
 #### Type de request
@@ -1053,10 +1056,11 @@ null
 ```
 ---
 
-<a name="getHumiditeUneSemaine"></a>
+<a name="getHumiditeUnMois"></a>
 
 #### URL 
 /terrarium/getHumiditeUnMois
+/terrarium/getParametresUnMois/2
 #### Utilisation
 recuperer les donnes de humidite d'une mois
 #### Type de request
