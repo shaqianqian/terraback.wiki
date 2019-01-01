@@ -11,6 +11,10 @@
 <a href="#getParametresUneSemaine">10. recuperer les donnes d'une semaine </a><br>
 <a href="#getTemperaturesUneSemaine">11. recuperer les donnes de temperatures d'une semaine </a><br>
 <a href="#getHumiditeUneSemaine">12. recuperer les donnes de humidites d'une semaine </a><br>
+<a href="#getParametresUnMois">13. recuperer les donnes d'un mois </a><br>
+<a href="#getTemperaturesUnMois">14. recuperer les donnes de temperatures d'Un mois </a><br>
+<a href="#getHumiditeUnMois">15. recuperer les donnes de humidites d'un mois </a><br>
+
 
 
 <a name="getAll"></a>
@@ -788,7 +792,7 @@ null
 #### URL 
 /terrarium/getHumiditeUneSemaine
 #### Utilisation
-recuperer les donnes de temperature d'une semaine
+recuperer les donnes de humidite d'une semaine
 #### Type de request
 get
 #### Parametre de request
@@ -852,4 +856,272 @@ null
     }
 }
 ```
+---
+
+<a name="getParametresUnMois"></a>
+
+#### URL 
+/terrarium/getParametresUnMois
+#### Utilisation
+recuperer les donnes d'un mois
+#### Type de request
+get
+#### Parametre de request
+
+null
+
+#### exemple de valeurs retournés en JSON
+
+``` json
+{
+    "code": 0,
+    "msg": "reussi",
+    "data": {
+        "sensors": [
+            {
+                "id": 1,
+                "name": "Temperature",
+                "symbol": "°C",
+                "isProg": "true",
+                "isOn": "false",
+                "values": [
+                    {
+                        "y": 32.31,
+                        "t": "2018-12-17 22:13:50"
+                    },
+                    {
+                        "y": 34.04,
+                        "t": "2018-12-17 22:14:30"
+                    },
+                    {
+                        "y": 36.39,
+                        "t": "2018-12-17 22:15:10"
+                    },
+                    {
+                        "y": 33.49,
+                        "t": "2018-12-18 16:01:12"
+                    },
+                    {
+                        "y": 30.21,
+                        "t": "2018-12-18 16:01:52"
+                    },
+                    {
+                        "y": 35.03,
+                        "t": "2018-12-26 19:14:47"
+                    },
+                    {
+                        "y": 35.17,
+                        "t": "2018-12-26 19:15:27"
+                    },
+                    {
+                        "y": 32.16,
+                        "t": "2018-12-26 19:16:07"
+                    },
+                    {
+                        "y": 32.13,
+                        "t": "2019-01-01 15:07:27"
+                    },
+                    {
+                        "y": 30.07,
+                        "t": "2019-01-01 15:08:07"
+                    }
+                ]
+            },
+            {
+                "id": 2,
+                "name": "Humidite",
+                "symbol": "%",
+                "isProg": "true",
+                "isOn": "false",
+                "values": [
+                    {
+                        "y": 76.06,
+                        "t": "2018-12-17 22:13:50"
+                    },
+                    {
+                        "y": 74.78,
+                        "t": "2018-12-17 22:14:30"
+                    },
+                    {
+                        "y": 96.59,
+                        "t": "2018-12-17 22:15:10"
+                    },
+                    {
+                        "y": 78.98,
+                        "t": "2018-12-18 16:01:12"
+                    },
+                    {
+                        "y": 98.8,
+                        "t": "2018-12-18 16:01:52"
+                    },
+                    {
+                        "y": 77.17,
+                        "t": "2018-12-26 19:14:47"
+                    },
+                    {
+                        "y": 81.81,
+                        "t": "2018-12-26 19:15:27"
+                    },
+                    {
+                        "y": 80.3,
+                        "t": "2018-12-26 19:16:07"
+                    },
+                    {
+                        "y": 95.72,
+                        "t": "2019-01-01 15:07:27"
+                    },
+                    {
+                        "y": 91.99,
+                        "t": "2019-01-01 15:08:07"
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+---
+
+<a name="getTemperaturesUnMois"></a>
+
+#### URL 
+/terrarium/getTemperaturesUnMois
+#### Utilisation
+recuperer les donnes de temperature d'un mois
+#### Type de request
+get
+#### Parametre de request
+
+null
+
+#### exemple de valeurs retournés en JSON
+
+``` json
+{
+    "code": 0,
+    "msg": "reussi",
+    "data": {
+        "id": 1,
+        "name": "Temperature",
+        "symbol": "°C",
+        "isProg": "true",
+        "isOn": "false",
+        "values": [
+            {
+                "y": 32.31,
+                "t": "2018-12-17 22:13:50"
+            },
+            {
+                "y": 34.04,
+                "t": "2018-12-17 22:14:30"
+            },
+            {
+                "y": 36.39,
+                "t": "2018-12-17 22:15:10"
+            },
+            {
+                "y": 33.49,
+                "t": "2018-12-18 16:01:12"
+            },
+            {
+                "y": 30.21,
+                "t": "2018-12-18 16:01:52"
+            },
+            {
+                "y": 35.03,
+                "t": "2018-12-26 19:14:47"
+            },
+            {
+                "y": 35.17,
+                "t": "2018-12-26 19:15:27"
+            },
+            {
+                "y": 32.16,
+                "t": "2018-12-26 19:16:07"
+            },
+            {
+                "y": 32.13,
+                "t": "2019-01-01 15:07:27"
+            },
+            {
+                "y": 30.07,
+                "t": "2019-01-01 15:08:07"
+            }
+        ]
+    }
+}
+```
+---
+
+<a name="getHumiditeUneSemaine"></a>
+
+#### URL 
+/terrarium/getHumiditeUneSemaine
+#### Utilisation
+recuperer les donnes de humidite d'une mois
+#### Type de request
+get
+#### Parametre de request
+
+null
+
+#### exemple de valeurs retournés en JSON
+
+``` json
+{
+    "code": 0,
+    "msg": "reussi",
+    "data": {
+        "id": 2,
+        "name": "Humidite",
+        "symbol": "%",
+        "isProg": "true",
+        "isOn": "false",
+        "values": [
+            {
+                "y": 77.17,
+                "t": "2018-12-26 19:14:47"
+            },
+            {
+                "y": 53.53,
+                "t": "2018-12-26 19:15:07"
+            },
+            {
+                "y": 81.81,
+                "t": "2018-12-26 19:15:27"
+            },
+            {
+                "y": 52,
+                "t": "2018-12-26 19:15:47"
+            },
+            {
+                "y": 80.3,
+                "t": "2018-12-26 19:16:07"
+            },
+            {
+                "y": 87.58,
+                "t": "2019-01-01 15:07:07"
+            },
+            {
+                "y": 95.72,
+                "t": "2019-01-01 15:07:27"
+            },
+            {
+                "y": 70.96,
+                "t": "2019-01-01 15:07:47"
+            },
+            {
+                "y": 91.99,
+                "t": "2019-01-01 15:08:07"
+            },
+            {
+                "y": 92.68,
+                "t": "2019-01-01 15:08:27"
+            }
+        ]
+    }
+}
+```
+---
+
 <a href="#top">comme back to catalogue</a><br>
