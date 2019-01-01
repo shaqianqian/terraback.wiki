@@ -226,7 +226,7 @@ null
 #### Utilisation
 changer le facon de controler le lumiere(manuellement ou programmablement)
 #### Type de request
-post
+get
 #### Parametre de request
 <table>
         <tr>
@@ -268,7 +268,7 @@ post
 #### Utilisation
 change l'etat de lumiere quand il est controle manuellement
 #### Type de request
-post
+get
 #### Parametre de request
 <table>
         <tr>
