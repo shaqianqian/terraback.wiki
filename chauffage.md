@@ -117,7 +117,7 @@ post
 #### Utilisation
 modifier tous les parametres de chauffage
 #### Type de request
-post
+get
 #### Parametre de request
 
 <table>
@@ -233,7 +233,7 @@ null
 #### Utilisation
 changer le facon de controler le chauffage(manuellement ou programmablement)
 #### Type de request
-post
+get
 #### Parametre de request
 <table>
         <tr>
@@ -275,7 +275,7 @@ post
 #### Utilisation
 change l'etat de chauffage quand il est controle manuellement
 #### Type de request
-post
+get
 #### Parametre de request
 <table>
         <tr>
