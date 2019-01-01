@@ -590,7 +590,7 @@ get
 #### URL 
 /terrarium/getParametresUneSemaine
 #### Utilisation
-recuperer les donnees d'un sensor
+recuperer les donnes d'une semaine
 #### Type de request
 get
 #### Parametre de request
