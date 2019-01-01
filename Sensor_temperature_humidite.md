@@ -5,8 +5,9 @@
 <a href="#delete">4. supprime une ligne de parametre au terrarium</a><br>
 <a href="#getCurrentTemperaturesVO">5. recuperer les temperatures recentes, maximal et minimal</a><br>
 <a href="#getCurrentHumiditesVO">6. recuperer les humidites recentes, maximal et minimal</a><br>
-<a href="#getParametres">7. recuperer les donnees de tous les sensors pour les graphe</a><br>
-<a href="#getParametresbyid">8. recuperer les donnees d'un sensor </a><br>
+<a href="#getCurrentParametre">7. recuperer les donnees les plus recents pour les graphe</a><br>
+<a href="#getParametres">8. recuperer les donnees de tous les sensors pour les graphe</a><br>
+<a href="#getParametresbyid">9. recuperer les donnees d'un sensor </a><br>
 
 <a name="getAll"></a>
 #### URL  
@@ -347,6 +348,51 @@ get
             }
         ]
     }
+}
+```
+<a href="#top">comme back to catalogue</a><br>
+
+---  
+
+<a name="getParametre"></a>
+
+#### URL 
+/terrarium/terrarium/getCurrentParametre
+#### Utilisation
+recuperer les donnees les plus recents pour la graphe
+#### Type de request
+get
+
+#### Parametre de request
+
+null
+
+#### exemple de valeurs retournés en JSON
+
+``` json
+{
+    "code": 0,
+    "msg": "reussi",
+    "data": [
+        {
+            "id": 1,
+            "name": "temperature",
+            "symbol": "°C",
+            "isProg": "true",
+            "isOn": "false",
+            "y": 34.94,
+            "t": "2019-01-01 15:08:42"
+        },
+        {
+            "id": 2,
+            "name": "humidity",
+            "symbol": "%",
+            "isProg": "true",
+            "isOn": "true",
+            "y": 73.86,
+            "t": "2019-01-01 15:08:42"
+        }
+    ]
 }
 ```
 <a href="#top">comme back to catalogue</a><br>
