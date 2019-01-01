@@ -1056,7 +1056,7 @@ null
 <a name="getHumiditeUneSemaine"></a>
 
 #### URL 
-/terrarium/getHumiditeUneSemaine
+/terrarium/getHumiditeUnMois
 #### Utilisation
 recuperer les donnes de humidite d'une mois
 #### Type de request
