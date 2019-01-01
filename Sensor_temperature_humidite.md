@@ -9,6 +9,9 @@
 <a href="#getParametres">8. recuperer les donnees de tous les sensors pour les graphe</a><br>
 <a href="#getParametresbyid">9. recuperer les donnees d'un sensor </a><br>
 <a href="#getParametresUneSemaine">10. recuperer les donnes d'une semaine </a><br>
+<a href="#getTemperaturesUneSemaine">11. recuperer les donnes de temperatures d'une semaine </a><br>
+<a href="#getHumiditeUneSemaine">12. recuperer les donnes de humidites d'une semaine </a><br>
+
 
 <a name="getAll"></a>
 #### URL  
@@ -707,5 +710,146 @@ null
     }
 }
 ```
+---
 
+<a name="getTemperaturesUneSemaine"></a>
+
+#### URL 
+/terrarium/getTemperaturesUneSemaine
+#### Utilisation
+recuperer les donnes de temperature d'une semaine
+#### Type de request
+get
+#### Parametre de request
+
+null
+
+#### exemple de valeurs retournés en JSON
+
+``` json
+{
+    "code": 0,
+    "msg": "reussi",
+    "data": {
+        "id": 1,
+        "name": "Temperature",
+        "symbol": "°C",
+        "isProg": "true",
+        "isOn": "false",
+        "values": [
+            {
+                "y": 35.03,
+                "t": "2018-12-26 19:14:47"
+            },
+            {
+                "y": 35.71,
+                "t": "2018-12-26 19:15:07"
+            },
+            {
+                "y": 35.17,
+                "t": "2018-12-26 19:15:27"
+            },
+            {
+                "y": 31.1,
+                "t": "2018-12-26 19:15:47"
+            },
+            {
+                "y": 32.16,
+                "t": "2018-12-26 19:16:07"
+            },
+            {
+                "y": 36.5,
+                "t": "2019-01-01 15:07:07"
+            },
+            {
+                "y": 32.13,
+                "t": "2019-01-01 15:07:27"
+            },
+            {
+                "y": 35.65,
+                "t": "2019-01-01 15:07:47"
+            },
+            {
+                "y": 30.07,
+                "t": "2019-01-01 15:08:07"
+            },
+            {
+                "y": 30.99,
+                "t": "2019-01-01 15:08:27"
+            }
+        ]
+    }
+}
+```
+---
+
+<a name="getHumiditeUneSemaine"></a>
+
+#### URL 
+/terrarium/getHumiditeUneSemaine
+#### Utilisation
+recuperer les donnes de temperature d'une semaine
+#### Type de request
+get
+#### Parametre de request
+
+null
+
+#### exemple de valeurs retournés en JSON
+
+``` json
+{
+    "code": 0,
+    "msg": "reussi",
+    "data": {
+        "id": 2,
+        "name": "Humidite",
+        "symbol": "%",
+        "isProg": "true",
+        "isOn": "false",
+        "values": [
+            {
+                "y": 77.17,
+                "t": "2018-12-26 19:14:47"
+            },
+            {
+                "y": 53.53,
+                "t": "2018-12-26 19:15:07"
+            },
+            {
+                "y": 81.81,
+                "t": "2018-12-26 19:15:27"
+            },
+            {
+                "y": 52,
+                "t": "2018-12-26 19:15:47"
+            },
+            {
+                "y": 80.3,
+                "t": "2018-12-26 19:16:07"
+            },
+            {
+                "y": 87.58,
+                "t": "2019-01-01 15:07:07"
+            },
+            {
+                "y": 95.72,
+                "t": "2019-01-01 15:07:27"
+            },
+            {
+                "y": 70.96,
+                "t": "2019-01-01 15:07:47"
+            },
+            {
+                "y": 91.99,
+                "t": "2019-01-01 15:08:07"
+            },
+            {
+                "y": 92.68,
+                "t": "2019-01-01 15:08:27"
+            }
+        ]
+    }
+}
+```
 <a href="#top">comme back to catalogue</a><br>
