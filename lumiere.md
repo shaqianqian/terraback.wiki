@@ -102,7 +102,7 @@ post
 <a name="updateAll"></a>
 
 #### URL  
-/terrarium/chauffage/UpdateAll
+/terrarium/lumiere/UpdateAll
 #### Utilisation
 modifier tous les parametres de lumiere
 #### Type de request
