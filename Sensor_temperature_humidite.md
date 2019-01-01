@@ -12,7 +12,7 @@
 <a href="#getTemperaturesUneSemaine">11. recuperer les donnes de temperatures d'une semaine </a><br>
 <a href="#getHumiditeUneSemaine">12. recuperer les donnes de humidites d'une semaine </a><br>
 <a href="#getParametresUnMois">13. recuperer les donnes d'un mois </a><br>
-<a href="#getTemperaturesUnMois">14. recuperer les donnes de temperatures d'Un mois </a><br>
+<a href="#getTemperaturesUnMois">14. recuperer les donnes de temperatures d'un mois </a><br>
 <a href="#getHumiditeUnMois">15. recuperer les donnes de humidites d'un mois </a><br>
 
 
@@ -719,7 +719,8 @@ null
 <a name="getTemperaturesUneSemaine"></a>
 
 #### URL 
-/terrarium/getTemperaturesUneSemaine
+/terrarium/getTemperaturesUneSemaine  
+
 /terrarium/getParametresUneSemaine/1
 #### Utilisation
 recuperer les donnes de temperature d'une semaine
@@ -791,7 +792,8 @@ null
 <a name="getHumiditeUneSemaine"></a>
 
 #### URL 
-/terrarium/getHumiditeUneSemaine
+/terrarium/getHumiditeUneSemaine   
+
 /terrarium/getParametresUneSemaine/2
 #### Utilisation
 recuperer les donnes de humidite d'une semaine
@@ -987,7 +989,8 @@ null
 <a name="getTemperaturesUnMois"></a>
 
 #### URL 
-/terrarium/getTemperaturesUnMois
+/terrarium/getTemperaturesUnMois  
+ 
 /terrarium/getParametresUnMois/1
 #### Utilisation
 recuperer les donnes de temperature d'un mois
@@ -1059,7 +1062,8 @@ null
 <a name="getHumiditeUnMois"></a>
 
 #### URL 
-/terrarium/getHumiditeUnMois
+/terrarium/getHumiditeUnMois  
+
 /terrarium/getParametresUnMois/2
 #### Utilisation
 recuperer les donnes de humidite d'une mois
