@@ -306,10 +306,10 @@ get
         </tr>
         <tr>
             <th>isProg</th>
-            <th>boolean</th>
+            <th>key:boolean</th>
             <th>oui</th>
             <th>Le facon de controller le lumiere, manuellement ou programmblement</th>
-            <th>true</th>
+            <th>"isProg":true</th>
         </tr>
   
 </table>
@@ -348,10 +348,10 @@ get
         </tr>
         <tr>
             <th>etat</th>
-            <th>boolean</th>
+            <th>key:boolean</th>
             <th>oui</th>
             <th>l'etat de lumiere quand il est controle manuellement</th>
-            <th>true</th>
+            <th>"etat":true</th>
         </tr>
   
 </table>
