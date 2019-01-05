@@ -3,8 +3,8 @@
 <a href="#configurermodehoraire">2. configurer la pulverisation en mode horaire</a><br>
 <a href="#ajouteuneheuremodehygrometrie">3. ajouter un nouvelle heure(le temps ou on lance la hygrometrie) de configuration(mode horaire)</a><br>
 <a href="#deleteHeureModeHoraire">4.  supprime un heure(le temps ou on lance la hygrometrie) de configuration(mode horaire)</a><br>
-<a href="#changeControleInterrupteur">5. changer le facon de controler le chauffage(manuellement ou programmablement)</a><br>
-<a href="#changeEtatInterrupteurManuellement">6. change l'etat de chauffage quand il est controle manuellement</a><br>
+<a href="#configurermodehorairetouteannee">5. configurer la pulverisation en mode horaire pour toute l'annee</a><br>
+<a href="#changeMode">6.changer la mode de controle en pulverisation</a><br>
 
 <a name="getConfiguration"></a>
 #### URL  
@@ -242,14 +242,14 @@ get
 }
 ``` 
 
-<a name="changeControleInterrupteur"></a>
+<a name="configurermodehorairetouteannee"></a>
 
 #### URL  
-/terrarium/chauffage/changeControleInterrupteur
+/terrarium/chauffage/UpdateTouteLanneeModeHoraire
 #### Utilisation
-changer le facon de controler le chauffage(manuellement ou programmablement)
+configurer le pulverisation en mode horaire pour toute l'annee
 #### Type de request
-get
+post
 #### Parametre de request
 <table>
         <tr>
@@ -260,11 +260,24 @@ get
             <th>exemple</th>
         </tr>
         <tr>
-            <th>isProg</th>
-            <th>boolean</th>
+            <th>List《pulverisationheure》</th>
+            <th>List</th>
             <th>oui</th>
-            <th>Le facon de controller le chauffage, manuellement ou programmblement</th>
-            <th>true</th>
+            <th>les listes de heures pour configurer le pulverisation en mode horaire</th>
+            <th> [
+        {
+            "moisDebut": 1,
+            "moisFin": 6,
+            "heureDebut": 2,
+            "heureFin": 10
+        },
+        {
+            "moisDebut": 1,
+            "moisFin": 6,
+            "heureDebut": 12,
+            "heureFin": 20
+        }
+    ]</th>
         </tr>
   
 </table>
@@ -276,20 +289,34 @@ get
     "code": 0,
     "msg": "reussi",
     "data": {
-        "id": 2,
-        "type": "chauffage",
-        "etat": true,
-        "prog": false
+        "id": 1,
+        "moisDebut": 1,
+        "moisFin": 12,
+        "mode": "",
+        "duree_hygrometrie": 0,
+        "pulverisationheure": [
+            {
+                "id": 1,
+                "heure": 0,
+                "duree": 0
+            },
+            {
+                "id": 2,
+                "heure": 0,
+                "duree": 0
+            }
+        ],
+        "taux_hygrometrie_min": 0,
+        "taux_hygrometrie_max": 0
     }
 }
 ``` 
 
-<a name="changeEtatInterrupteurManuellement"></a>
+<a name="changeMode"></a>
 
 #### URL  
-/terrarium/chauffage/changeEtatInterrupteurManuellement
-#### Utilisation
-change l'etat de chauffage quand il est controle manuellement
+/terrarium/pulverisation/changeMode
+changer la mode de controle en pulverisation
 #### Type de request
 get
 #### Parametre de request
@@ -302,11 +329,11 @@ get
             <th>exemple</th>
         </tr>
         <tr>
-            <th>etat</th>
-            <th>boolean</th>
+            <th>nom de mode</th>
+            <th>key:value</th>
             <th>oui</th>
-            <th>l'etat de chauffage quand il est controle manuellement</th>
-            <th>true</th>
+            <th> la mode de controle en pulverisation</th>
+            <th>"mode":"horaire"</th>
         </tr>
   
 </table>
@@ -318,10 +345,25 @@ get
     "code": 0,
     "msg": "reussi",
     "data": {
-        "id": 2,
-        "type": "chauffage",
-        "etat": false,
-        "prog": false
+        "id": 1,
+        "moisDebut": 1,
+        "moisFin": 12,
+        "mode": "horaire",
+        "duree_hygrometrie": 0,
+        "pulverisationheure": [
+            {
+                "id": 1,
+                "heure": 0,
+                "duree": 0
+            },
+            {
+                "id": 2,
+                "heure": 0,
+                "duree": 0
+            }
+        ],
+        "taux_hygrometrie_min": 0,
+        "taux_hygrometrie_max": 0
     }
 }
 ``` 
