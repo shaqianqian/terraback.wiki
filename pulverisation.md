@@ -210,7 +210,7 @@ get
         </tr>
         <tr>
             <th> duree et heure </th>
-            <th>key:value</th>
+            <th>key:int</th>
             <th>oui</th>
             <th>une heure en configuration</th>
             <th>
@@ -337,7 +337,7 @@ get
         </tr>
         <tr>
             <th>nom de mode</th>
-            <th>key:value</th>
+            <th>key:string</th>
             <th>oui</th>
             <th> la mode de controle en pulverisation</th>
             <th>"mode":"horaire"</th>
