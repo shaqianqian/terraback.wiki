@@ -1,7 +1,7 @@
 <a name="top"></a>
 <a href="#getAll">1. recuperer la configuration de pulverisation</a><br>
 <a href="#add">2. configurer la pulverisation en mode horaire</a><br>
-<a href="#UpdateAll">3. modifier tous les parametres de chauffage</a><br>
+<a href="#UpdateAll">3. ajouter un nouvelle heure(le temps ou on lance la hygrometrie) de configuration(mode horaire)</a><br>
 <a href="#getEtatChauffage">4. recuperer l'etats et le facon d'etre controle de chauffage</a><br>
 <a href="#changeControleInterrupteur">5. changer le facon de controler le chauffage(manuellement ou programmablement)</a><br>
 <a href="#changeEtatInterrupteurManuellement">6. change l'etat de chauffage quand il est controle manuellement</a><br>
@@ -69,16 +69,13 @@ post
 {
     "pulverisationheure": [
         {
-            "moisDebut": 1,
-            "moisFin": 6,
-            "heureDebut": 2,
-            "heureFin": 10
+            "duree": 5,
+            "heure": 8
         },
         {
-            "moisDebut": 1,
-            "moisFin": 6,
-            "heureDebut": 12,
-            "heureFin": 20
+           
+            "duree": 3,
+            "heure": 20
         }
     ],
    "moisDebut":1,
@@ -104,14 +101,14 @@ post
         "duree_hygrometrie": 0,
         "pulverisationheure": [
             {
-                "id": 1,
-                "heure": 0,
-                "duree": 0
+                "id": 4,
+                "heure": 8,
+                "duree": 5
             },
             {
-                "id": 2,
-                "heure": 0,
-                "duree": 0
+                "id": 5,
+                "heure": 20,
+                "duree": 3
             }
         ],
         "taux_hygrometrie_min": 0,
@@ -122,9 +119,9 @@ post
 <a name="updateAll"></a>
 
 #### URL  
-/terrarium/chauffage/UpdateAll
+/terrarium/pulverisation/addHeureModeHoraire
 #### Utilisation
-modifier tous les parametres de chauffage
+ajouter un nouvelle heure(le temps ou on lance la hygrometrie) de configuration(mode horaire)
 #### Type de request
 get
 #### Parametre de request
@@ -138,37 +135,15 @@ get
             <th>exemple</th>
         </tr>
         <tr>
-            <th> List "Chauffage" </th>
-            <th>Json</th>
+            <th> duree et heure </th>
+            <th>key:value</th>
             <th>oui</th>
-            <th>Object de chauffage</th>
+            <th>une heure en configuration</th>
             <th>
-
-``` json
- [
-  {"max":46,
-      "min":42,
-      "moisDebut":4,
-      "moisFin":12,
-      "heureDebut":5,
-      "heureFin":20
-  },{"max":40,
-      "min":30,
-      "moisDebut":1,
-      "moisFin":3,
-      "heureDebut":5,
-      "heureFin":10},
- {"max":40,
-      "min":30,
-      "moisDebut":11,
-      "moisFin":12,
-      "heureDebut":15,
-      "heureFin":20
-		
- }
-]
-``` 
-</th></tr>
+            "duree":1,
+            "heure":6
+           </th>
+</tr>
        
 </table>
 
@@ -179,35 +154,32 @@ get
 {
     "code": 0,
     "msg": "reussi",
-    "data": [
-        {
-            "id": 38,
-            "moisDebut": 11,
-            "moisFin": 12,
-            "heureDebut": 15,
-            "heureFin": 20,
-            "min": 30,
-            "max": 40
-        },
-        {
-            "id": 37,
-            "moisDebut": 1,
-            "moisFin": 3,
-            "heureDebut": 5,
-            "heureFin": 10,
-            "min": 30,
-            "max": 40
-        },
-        {
-            "id": 36,
-            "moisDebut": 4,
-            "moisFin": 12,
-            "heureDebut": 5,
-            "heureFin": 20,
-            "min": 42,
-            "max": 46
-        }
-    ]
+    "data": {
+        "id": 1,
+        "moisDebut": 1,
+        "moisFin": 10,
+        "mode": "",
+        "duree_hygrometrie": 0,
+        "pulverisationheure": [
+            {
+                "id": 4,
+                "heure": 8,
+                "duree": 5
+            },
+            {
+                "id": 5,
+                "heure": 20,
+                "duree": 3
+            },
+            {
+                "id": 6,
+                "heure": 1,
+                "duree": 6
+            }
+        ],
+        "taux_hygrometrie_min": 0,
+        "taux_hygrometrie_max": 0
+    }
 }
 ``` 
 
