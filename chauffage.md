@@ -2,9 +2,10 @@
 <a href="#getAll">1. recuperer tous les parametres de chauffage</a><br>
 <a href="#add">2. ajouter une ligne de parametre au chauffage</a><br>
 <a href="#UpdateAll">3. modifier tous les parametres de chauffage</a><br>
-<a href="#getEtatChauffage">4. recuperer l'etats et le facon d'etre controle de chauffage</a><br>
-<a href="#changeControleInterrupteur">5. changer le facon de controler le chauffage(manuellement ou programmablement)</a><br>
-<a href="#changeEtatInterrupteurManuellement">6. change l'etat de chauffage quand il est controle manuellement</a><br>
+<a href="#UpdateTouteLannee">4. modifier tous les parametres de chauffage pour toute annee</a><br>
+<a href="#getEtatChauffage">5. recuperer l'etats et le facon d'etre controle de chauffage</a><br>
+<a href="#changeControleInterrupteur">6. changer le facon de controler le chauffage(manuellement ou programmablement)</a><br>
+<a href="#changeEtatInterrupteurManuellement">7. change l'etat de chauffage quand il est controle manuellement</a><br>
 
 <a name="getAll"></a>
 #### URL  
@@ -202,7 +203,7 @@ post
 }
 ``` 
 ``` 
-<a name="UpdateTouteLannee""></a>
+<a name="UpdateTouteLannee"></a>
 
 #### URL  
 /terrarium/chauffage//UpdateTouteLannee"
