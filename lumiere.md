@@ -2,9 +2,10 @@
 <a href="#getAll">1. recuperer tous les parametres de lumiere</a><br>
 <a href="#add">2. ajouter une ligne de parametre au lumiere</a><br>
 <a href="#UpdateAll">3. modifier tous les parametres de lumiere</a><br>
-<a href="#getEtatLumiere">4. recuperer l'etats et le facon d'etre controle de lumiere</a><br>
-<a href="#changeControleInterrupteur">5. changer le facon de controler le lumiere(manuellement ou programmablement)</a><br>
-<a href="#changeEtatInterrupteurManuellement">6. change l'etat de lumiere quand il est controle manuellement</a><br>
+<a href="#UpdateTouteLannee">4. modifier tous les parametres de lumiere de toute lannee</a><br>
+<a href="#getEtatLumiere">5. recuperer l'etats et le facon d'etre controle de lumiere</a><br>
+<a href="#changeControleInterrupteur">6. changer le facon de controler le lumiere(manuellement ou programmablement)</a><br>
+<a href="#changeEtatInterrupteurManuellement">7. change l'etat de lumiere quand il est controle manuellement</a><br>
 
 <a name="getAll"></a>
 #### URL  
@@ -190,6 +191,73 @@ post
             "moisFin": 12,
             "heureDebut": 21,
             "heureFin": 23
+        }
+    ]
+}
+``` 
+
+<a name="UpdateTouteLannee"></a>
+
+#### URL  
+/terrarium/lumiere/UpdateTouteLannee
+
+modifier tous les parametres de toute l'annee de la lumiere
+
+#### Type de request
+post
+#### Parametre de request
+
+<table>
+        <tr>
+            <th>nom de parametre</th>
+            <th>type</th>
+            <th>obligatoire</th>
+            <th>discription</th>
+            <th>exemple</th>
+        </tr>
+        <tr>
+            <th>List<Lumiere></th>
+            <th>List<Lumiere></th>
+            <th>oui</th>
+            <th>le max de temperature</th>
+            <th> [
+        {
+            "moisDebut": 1,
+            "moisFin": 6,
+            "heureDebut": 2,
+            "heureFin": 10
+        },
+        {
+            "moisDebut": 1,
+            "moisFin": 6,
+            "heureDebut": 12,
+            "heureFin": 20
+        }
+    ]</th>
+ </tr>
+</table>
+
+
+
+#### exemple de valeurs retournés en JSON
+``` json
+{
+    "code": 0,
+    "msg": "reussi",
+    "data": [
+        {
+            "id": 22,
+            "moisDebut": 1,
+            "moisFin": 12,
+            "heureDebut": 12,
+            "heureFin": 20
+        },
+        {
+            "id": 21,
+            "moisDebut": 1,
+            "moisFin": 12,
+            "heureDebut": 2,
+            "heureFin": 10
         }
     ]
 }
