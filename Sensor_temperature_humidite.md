@@ -184,10 +184,10 @@ get
         </tr>
         <tr>
             <th>id</th>
-            <th>int</th>
+            <th>key:int</th>
             <th>oui</th>
             <th>l'id de la ligne de parametre que vous voulez supprimer</th>
-            <th>2</th>
+            <th>"id":2</th>
         </tr>
    
 </table>
@@ -225,10 +225,10 @@ get
         </tr>
         <tr>
             <th>quantite</th>
-            <th>int</th>
+            <th>key:int</th>
             <th>non</th>
             <th>vous voulez obtenir combien de donnees ,default est 6</th>
-            <th>10</th>
+            <th>"quantite":10</th>
         </tr>
   
   
@@ -303,10 +303,10 @@ get
         </tr>
         <tr>
             <th>quantite</th>
-            <th>int</th>
+            <th>key:int</th>
             <th>non</th>
             <th>vous voulez obtenir combien de donnees ,default est 6</th>
-            <th>10</th>
+            <th>"quantite":10</th>
         </tr>
   
   
@@ -426,10 +426,10 @@ get
         </tr>
         <tr>
             <th>quantite</th>
-            <th>int</th>
+            <th>key:int</th>
             <th>non</th>
             <th>vous voulez obtenir combien de donnees ,default est 6</th>
-            <th>10</th>
+            <th>"quantite":10</th>
         </tr>
   
 </table>
@@ -538,14 +538,14 @@ get
             <th>int</th>
             <th>oui</th>
             <th>l'id de la ligne de parametre que vous voulez modifiez</th>
-            <th>2</th>
+            <th>"id":2</th>
         </tr>
         <tr>
             <th>quantite</th>
             <th>int</th>
             <th>non</th>
             <th>vous voulez obtenir combien de donnees ,default est 6</th>
-            <th>10</th>
+            <th>"quantite":10</th>
         </tr>
   
   
