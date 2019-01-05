@@ -117,7 +117,7 @@ post
 #### Utilisation
 modifier tous les parametres de chauffage
 #### Type de request
-get
+post
 #### Parametre de request
 
 <table>
@@ -197,6 +197,62 @@ get
             "heureFin": 20,
             "min": 42,
             "max": 46
+        }
+    ]
+}
+``` 
+``` 
+<a name="UpdateTouteLannee""></a>
+
+#### URL  
+/terrarium/chauffage//UpdateTouteLannee"
+
+modifier tous les parametres de toute l'annee de chauffage
+
+#### Type de request
+get
+#### Parametre de request
+
+<table>
+        <tr>
+            <th>nom de parametre</th>
+            <th>type</th>
+            <th>obligatoire</th>
+            <th>discription</th>
+            <th>exemple</th>
+        </tr>
+        <tr>
+            <th>max</th>
+            <th>key:double</th>
+            <th>oui</th>
+            <th>le max de temperature</th>
+            <th>"max":40</th>
+
+ <th>max</th>
+            <th>key:double</th>
+            <th>oui</th>
+            <th>le min de temperature</th>
+            <th>"min":30</th>
+</tr>
+       
+</table>
+
+
+
+#### exemple de valeurs retournés en JSON
+``` json
+{
+    "code": 0,
+    "msg": "reussi",
+    "data": [
+        {
+            "id": 5,
+            "moisDebut": 1,
+            "moisFin": 12,
+            "heureDebut": 0,
+            "heureFin": 23,
+            "min": 32,
+            "max": 45
         }
     ]
 }
