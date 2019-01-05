@@ -1,12 +1,12 @@
 <a name="top"></a>
-<a href="#getAll">1. recuperer la configuration de pulverisation</a><br>
-<a href="#add">2. configurer la pulverisation en mode horaire</a><br>
-<a href="#UpdateAll">3. ajouter un nouvelle heure(le temps ou on lance la hygrometrie) de configuration(mode horaire)</a><br>
-<a href="#getEtatChauffage">4. recuperer l'etats et le facon d'etre controle de chauffage</a><br>
+<a href="#getConfiguration">1. recuperer la configuration de pulverisation</a><br>
+<a href="#configurermodehoraire">2. configurer la pulverisation en mode horaire</a><br>
+<a href="#ajouteuneheuremodehygrometrie">3. ajouter un nouvelle heure(le temps ou on lance la hygrometrie) de configuration(mode horaire)</a><br>
+<a href="#deleteHeureModeHoraire">4.  supprime un heure(le temps ou on lance la hygrometrie) de configuration(mode horaire)</a><br>
 <a href="#changeControleInterrupteur">5. changer le facon de controler le chauffage(manuellement ou programmablement)</a><br>
 <a href="#changeEtatInterrupteurManuellement">6. change l'etat de chauffage quand il est controle manuellement</a><br>
 
-<a name="getAll"></a>
+<a name="getConfiguration"></a>
 #### URL  
 /terrarium/pulverisation/getConfiguration
 #### Utilisation
@@ -39,7 +39,7 @@ null
 }
 ``` 
 
-<a name="add"></a>
+<a name="configurermodehoraire"></a>
 
 #### URL  
 /terrarium/pulverisation/configureModeHoraire   
@@ -116,7 +116,7 @@ post
     }
 }
 ``` 
-<a name="updateAll"></a>
+<a name="ajouteuneheuremodehygrometrie"></a>
 
 #### URL  
 /terrarium/pulverisation/addHeureModeHoraire
@@ -183,26 +183,61 @@ get
 }
 ``` 
 
-<a name="getEtatChauffage"></a>
+<a name="deleteHeureModeHoraire"></a>
 
 #### URL  
-/terrarium/chauffage/getEtatChauffage
+/terrarium/pulverisation/deleteHeureModeHoraire
 #### Utilisation
 recuperer l'etats et le facon d'etre controle de chauffage
 #### Type de request
 get
 #### Parametre de request
-null
+
+<table>
+        <tr>
+            <th>nom de parametre</th>
+            <th>type</th>
+            <th>obligatoire</th>
+            <th>discription</th>
+            <th>exemple</th>
+        </tr>
+        <tr>
+            <th> duree et heure </th>
+            <th>key:value</th>
+            <th>oui</th>
+            <th>une heure en configuration</th>
+            <th>
+            "heure":1
+           </th>
+</tr>
+       
+</table>
+
 #### exemple de valeurs retournés en JSON
 ``` json
 {
     "code": 0,
     "msg": "reussi",
     "data": {
-        "id": 2,
-        "type": "chauffage",
-        "etat": true,
-        "prog": false
+        "id": 1,
+        "moisDebut": 1,
+        "moisFin": 10,
+        "mode": "",
+        "duree_hygrometrie": 0,
+        "pulverisationheure": [
+            {
+                "id": 4,
+                "heure": 8,
+                "duree": 5
+            },
+            {
+                "id": 5,
+                "heure": 20,
+                "duree": 3
+            }
+        ],
+        "taux_hygrometrie_min": 0,
+        "taux_hygrometrie_max": 0
     }
 }
 ``` 
