@@ -206,7 +206,7 @@ post
 <a name="UpdateTouteLannee"></a>
 
 #### URL  
-/terrarium/chauffage//UpdateTouteLannee"
+/terrarium/chauffage/UpdateTouteLannee
 
 modifier tous les parametres de toute l'annee de chauffage
 
@@ -228,8 +228,8 @@ get
             <th>oui</th>
             <th>le max de temperature</th>
             <th>"max":40</th>
-
- <th>max</th>
+ </tr><tr>
+           <th>min</th>
             <th>key:double</th>
             <th>oui</th>
             <th>le min de temperature</th>
