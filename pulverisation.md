@@ -136,11 +136,18 @@ get
         </tr>
         <tr>
             <th> duree et heure </th>
-            <th>key:value</th>
+            <th>key:int</th>
+            <th>oui</th>
+            <th>une duree en configuration</th>
+            <th>
+            "duree":1,
+           </th>
+</tr>       <tr>
+            <th>heure </th>
+            <th>key:int</th>
             <th>oui</th>
             <th>une heure en configuration</th>
             <th>
-            "duree":1,
             "heure":6
            </th>
 </tr>
