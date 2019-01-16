@@ -296,25 +296,7 @@ changer le facon de controler le lumiere(manuellement ou programmablement)
 #### Type de request
 get
 #### Parametre de request
-<table>
-        <tr>
-            <th>nom de parametre</th>
-            <th>type</th>
-            <th>obligatoire</th>
-            <th>discription</th>
-            <th>exemple</th>
-        </tr>
-        <tr>
-            <th>isProg</th>
-            <th>key:boolean</th>
-            <th>oui</th>
-            <th>Le facon de controller le lumiere, manuellement ou programmblement</th>
-            <th>"isProg":true</th>
-        </tr>
-  
-</table>
-
-
+null
 #### exemple de valeurs retournés en JSON
 ``` json
 {
