@@ -334,24 +334,8 @@ change l'etat de chauffage quand il est controle manuellement
 #### Type de request
 get
 #### Parametre de request
-<table>
-        <tr>
-            <th>nom de parametre</th>
-            <th>type</th>
-            <th>obligatoire</th>
-            <th>discription</th>
-            <th>exemple</th>
-        </tr>
-        <tr>
-            <th>etat</th>
-            <th>boolean</th>
-            <th>oui</th>
-            <th>l'etat de chauffage quand il est controle manuellement</th>
-            <th>true</th>
-        </tr>
-  
-</table>
 
+null
 
 #### exemple de valeurs retournés en JSON
 ``` json
