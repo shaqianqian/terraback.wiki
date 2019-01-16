@@ -1,12 +1,12 @@
 <a name="top"></a>
 <a href="#getMode">1. Recuperer la facon de controler la pulverisation</a><br>
-<a href="#getConfigurationHoraire">2. Recuperer la configuration en mode horaire pour pulverisation</a><br>
-<a href="#getConfigurationHygrometrie">3. Recuperer la configuration en mode hygrometrie pour pulverisation</a><br>
-<a href="#configurermodehoraire">4. configurer la pulverisation en mode horaire</a><br>
-<a href="#configureModeHygrometrie">5.configurer la pulverisation en mode hygrometrie</a><br>
-<a href="#deleteHeureModeHoraire">4.  supprime un heure(le temps ou on lance la hygrometrie) de configuration(mode horaire)</a><br>
-<a href="#configurermodehorairetouteannee">5. configurer la pulverisation en mode horaire pour toute l'annee</a><br>
-<a href="#changeMode">6.changer la mode de controle en pulverisation</a><br>
+<a href="#changeMode">2. Changer la mode de controle en pulverisation</a><br>
+<a href="#getConfigurationHoraire">3. Recuperer la configuration en mode horaire pour pulverisation</a><br>
+<a href="#getConfigurationHygrometrie">4. Recuperer la configuration en mode hygrometrie pour pulverisation</a><br>
+<a href="#configurermodehoraire">5. configurer la pulverisation en mode horaire</a><br>
+<a href="#configureModeHygrometrie">6. configurer la pulverisation en mode hygrometrie</a><br>
+<a href="#configureModeHoraireTouteAnnee">7. configurer la pulverisation en mode horaire pour toute l'annee</a><br>
+<a href="#configureModeHygrometrieTouteAnnee">8. configurer la pulverisation en mode hygrometrie pour toute l'annee</a><br>
 
 <a name="getMode"></a>
 #### URL  
@@ -28,6 +28,36 @@ null
     }
 }
 ``` 
+
+
+<a name="changeMode"></a>
+
+#### URL  
+/terrarium/pulverisation/changeMode
+
+#### Utilisation
+changer la mode de controle en pulverisation
+
+#### Type de request
+get
+#### Parametre de request
+
+null
+
+
+#### exemple de valeurs retournés en JSON
+``` json
+{
+    "code": 0,
+    "msg": "reussi",
+    "data": {
+        "id": 1,
+        "mode": "hygrometrie"
+    }
+}
+
+``` 
+
 <a name="getConfigurationHoraire"></a>
 #### URL  
 /terrarium/pulverisation/getConfigurationHoraire
@@ -44,38 +74,71 @@ null
     "msg": "reussi",
     "data": [
         {
-            "id": 40,
+            "id": 48,
             "moisDebut": 1,
-            "moisFin": 12,
+            "moisFin": 5,
             "heureDebut": 0,
             "heureFin": 0,
             "mode": "horaire",
             "duree_hygrometrie": 0,
             "pulverisationheure": [
                 {
-                    "id": 83,
+                    "id": 98,
                     "heure": 17,
                     "duree": 17
                 },
                 {
-                    "id": 82,
+                    "id": 97,
                     "heure": 16,
                     "duree": 11
                 },
                 {
-                    "id": 81,
+                    "id": 96,
                     "heure": 15,
                     "duree": 8
                 },
                 {
-                    "id": 80,
-                    "heure": 7,
+                    "id": 95,
+                    "heure": 10,
                     "duree": 6
                 },
                 {
-                    "id": 79,
-                    "heure": 5,
+                    "id": 94,
+                    "heure": 23,
+                    "duree": 6
+                },
+                {
+                    "id": 93,
+                    "heure": 22,
                     "duree": 5
+                }
+            ],
+            "taux_hygrometrie_min": 0,
+            "taux_hygrometrie_max": 0
+        },
+        {
+            "id": 49,
+            "moisDebut": 6,
+            "moisFin": 9,
+            "heureDebut": 0,
+            "heureFin": 0,
+            "mode": "horaire",
+            "duree_hygrometrie": 0,
+            "pulverisationheure": [
+                {
+                    "id": 101,
+                    "heure": 7,
+                    "duree": 3
+                },
+                {
+                    "id": 100,
+                    "heure": 3,
+                    "duree": 3
+                },
+                {
+                    "id": 99,
+                    "heure": 1,
+                    "duree": 1
                 }
             ],
             "taux_hygrometrie_min": 0,
@@ -172,7 +235,6 @@ post
             "moisFin": 5,
             "pulverisationheure": [
                 {
-                  
                     "heure":22,
                     "duree": 5
                 },
@@ -205,7 +267,6 @@ post
             "moisFin": 9,
             "pulverisationheure": [
                 {
-                  
                     "heure": 1,
                     "duree": 1
                 },
@@ -218,15 +279,11 @@ post
                     "heure": 7,
                     "duree": 3
                 }
-            ]
-       
-        }
-        
-        
-        
-        
+            ]  
+        }      
         ]
 ``` 
+</th>
 </tr>
        
 </table>
@@ -313,6 +370,7 @@ post
     ]
 }
 ``` 
+
 <a name="configureModeHygrometrie"></a>
 
 #### URL  
@@ -337,16 +395,43 @@ post
             <th>oui</th>
             <th>une duree en configuration</th>
             <th>
-            "duree":1,
-           </th>
-</tr>       <tr>
-            <th>heure </th>
-            <th>key:int</th>
-            <th>oui</th>
-            <th>une heure en configuration</th>
-            <th>
-            "heure":6
-           </th>
+
+``` json
+
+            [
+        {
+            "moisDebut": 1,
+            "moisFin": 3,
+            "duree_hygrometrie":6,
+            "taux_hygrometrie_max":90,
+            "taux_hygrometrie_min":50,
+            "heureDebut":10,
+            "heureFin":23
+       
+        },      {
+            "moisDebut": 3,
+            "moisFin": 8,
+            "duree_hygrometrie":6,
+            "taux_hygrometrie_max":40,
+            "taux_hygrometrie_min":20,
+            "heureDebut":10,
+            "heureFin":15
+       
+        }
+        ,      {
+            "moisDebut": 9,
+            "moisFin": 12,
+            "duree_hygrometrie":6,
+            "taux_hygrometrie_max":40,
+            "taux_hygrometrie_min":20,
+            "heureDebut":10,
+            "heureFin":15
+       
+        }
+        ] 
+
+``` 
+</th>
 </tr>
        
 </table>
@@ -358,103 +443,56 @@ post
 {
     "code": 0,
     "msg": "reussi",
-    "data": {
-        "id": 1,
-        "moisDebut": 1,
-        "moisFin": 10,
-        "mode": "",
-        "duree_hygrometrie": 0,
-        "pulverisationheure": [
-            {
-                "id": 4,
-                "heure": 8,
-                "duree": 5
-            },
-            {
-                "id": 5,
-                "heure": 20,
-                "duree": 3
-            },
-            {
-                "id": 6,
-                "heure": 1,
-                "duree": 6
-            }
-        ],
-        "taux_hygrometrie_min": 0,
-        "taux_hygrometrie_max": 0
-    }
+    "data": [
+        {
+            "id": 45,
+            "moisDebut": 9,
+            "moisFin": 12,
+            "heureDebut": 10,
+            "heureFin": 15,
+            "mode": "hygrometrie",
+            "duree_hygrometrie": 6,
+            "pulverisationheure": null,
+            "taux_hygrometrie_min": 20,
+            "taux_hygrometrie_max": 40
+        },
+        {
+            "id": 44,
+            "moisDebut": 4,
+            "moisFin": 8,
+            "heureDebut": 10,
+            "heureFin": 15,
+            "mode": "hygrometrie",
+            "duree_hygrometrie": 6,
+            "pulverisationheure": null,
+            "taux_hygrometrie_min": 20,
+            "taux_hygrometrie_max": 40
+        },
+        {
+            "id": 43,
+            "moisDebut": 1,
+            "moisFin": 3,
+            "heureDebut": 10,
+            "heureFin": 23,
+            "mode": "hygrometrie",
+            "duree_hygrometrie": 6,
+            "pulverisationheure": null,
+            "taux_hygrometrie_min": 50,
+            "taux_hygrometrie_max": 90
+        }
+    ]
 }
 ``` 
 
-<a name="deleteHeureModeHoraire"></a>
-
+<a name="configureModeHoraireTouteAnnee"></a>
 #### URL  
-/terrarium/pulverisation/deleteHeureModeHoraire
+/terrarium/pulverisation/configureModeHoraireTouteAnnee
 #### Utilisation
-recuperer l'etats et le facon d'etre controle de chauffage
-#### Type de request
-get
-#### Parametre de request
-
-<table>
-        <tr>
-            <th>nom de parametre</th>
-            <th>type</th>
-            <th>obligatoire</th>
-            <th>discription</th>
-            <th>exemple</th>
-        </tr>
-        <tr>
-            <th> duree et heure </th>
-            <th>key:int</th>
-            <th>oui</th>
-            <th>une heure en configuration</th>
-            <th>
-            "heure":1
-           </th>
-</tr>
-       
-</table>
-
-#### exemple de valeurs retournés en JSON
-``` json
-{
-    "code": 0,
-    "msg": "reussi",
-    "data": {
-        "id": 1,
-        "moisDebut": 1,
-        "moisFin": 10,
-        "mode": "",
-        "duree_hygrometrie": 0,
-        "pulverisationheure": [
-            {
-                "id": 4,
-                "heure": 8,
-                "duree": 5
-            },
-            {
-                "id": 5,
-                "heure": 20,
-                "duree": 3
-            }
-        ],
-        "taux_hygrometrie_min": 0,
-        "taux_hygrometrie_max": 0
-    }
-}
-``` 
-
-<a name="configurermodehorairetouteannee"></a>
-
-#### URL  
-/terrarium/chauffage/UpdateTouteLanneeModeHoraire
-#### Utilisation
-configurer le pulverisation en mode horaire pour toute l'annee
+Recuperer la configuration en mode horaire pour pulverisation pour toute l'annee
 #### Type de request
 post
 #### Parametre de request
+
 <table>
         <tr>
             <th>nom de parametre</th>
@@ -464,66 +502,106 @@ post
             <th>exemple</th>
         </tr>
         <tr>
-            <th>List《pulverisationheure》</th>
-            <th>List</th>
+            <th>Configuration</th>
+            <th>List[Json]</th>
             <th>oui</th>
-            <th>les listes de heures pour configurer le pulverisation en mode horaire</th>
-            <th> [
-        {
-            "moisDebut": 1,
-            "moisFin": 6,
-            "heureDebut": 2,
-            "heureFin": 10
-        },
-        {
-            "moisDebut": 1,
-            "moisFin": 6,
-            "heureDebut": 12,
-            "heureFin": 20
-        }
-    ]</th>
-        </tr>
-  
-</table>
+            <th>Object de pulverisation</th>
+            <th> 
 
-
-#### exemple de valeurs retournés en JSON
 ``` json
-{
-    "code": 0,
-    "msg": "reussi",
-    "data": {
-        "id": 1,
-        "moisDebut": 1,
-        "moisFin": 12,
-        "mode": "",
-        "duree_hygrometrie": 0,
-        "pulverisationheure": [
-            {
-                "id": 1,
-                "heure": 0,
-                "duree": 0
-            },
-            {
-                "id": 2,
-                "heure": 0,
-                "duree": 0
-            }
-        ],
-        "taux_hygrometrie_min": 0,
-        "taux_hygrometrie_max": 0
-    }
-}
+
+       {
+            "pulverisationheure": [
+                {
+                  
+                    "heure": 5,
+                    "duree": 5
+                },
+                {
+                    "heure": 7,
+                    "duree": 6
+                }, 
+                {
+                    "heure": 15,
+                    "duree": 8
+                }, 
+                {
+                    "heure": 16,
+                    "duree": 11
+                }
+                , 
+                {
+                    "heure": 17,
+                    "duree": 17
+                }
+            ]
+       
+        }
+
 ``` 
 
-<a name="changeMode"></a>
+</th>
+</tr>
+       
+</table>
+
+
+
+#### exemple de valeurs retournés en JSON
+``` json
+{
+    "code": 0,
+    "msg": "reussi",
+    "data": [
+        {
+            "id": 28,
+            "moisDebut": 1,
+            "moisFin": 12,
+            "heureDebut": 1,
+            "heureFin": 9,
+            "mode": "hygrometrie",
+            "duree_hygrometrie": 6,
+            "pulverisationheure": [],
+            "taux_hygrometrie_min": 20,
+            "taux_hygrometrie_max": 40
+        },
+        {
+            "id": 27,
+            "moisDebut": 1,
+            "moisFin": 12,
+            "heureDebut": 10,
+            "heureFin": 15,
+            "mode": "hygrometrie",
+            "duree_hygrometrie": 6,
+            "pulverisationheure": [],
+            "taux_hygrometrie_min": 20,
+            "taux_hygrometrie_max": 40
+        },
+        {
+            "id": 26,
+            "moisDebut": 1,
+            "moisFin": 12,
+            "heureDebut": 21,
+            "heureFin": 23,
+            "mode": "hygrometrie",
+            "duree_hygrometrie": 6,
+            "pulverisationheure": [],
+            "taux_hygrometrie_min": 50,
+            "taux_hygrometrie_max": 90
+        }
+    ]
+}
+``` 
+<a name="configureModeHygrometrieTouteAnnee"></a>
 
 #### URL  
-/terrarium/pulverisation/changeMode
-changer la mode de controle en pulverisation
+/terrarium/pulverisation/configureModeHygrometrieTouteAnnee
+#### Utilisation
+configurer la pulverisation en mode hygrometrie pour toute l'annee
 #### Type de request
-get
+post
 #### Parametre de request
+
 <table>
         <tr>
             <th>nom de parametre</th>
@@ -533,13 +611,35 @@ get
             <th>exemple</th>
         </tr>
         <tr>
-            <th>nom de mode</th>
-            <th>key:string</th>
+            <th>configuration</th>
+            <th>List[json]</th>
             <th>oui</th>
-            <th> la mode de controle en pulverisation</th>
-            <th>"mode":"horaire"</th>
-        </tr>
-  
+            <th>une duree en configuration</th>
+            <th>
+            [
+        {
+            
+            "duree_hygrometrie":6,
+            "taux_hygrometrie_max":90,
+            "taux_hygrometrie_min":50,
+            "heureDebut":16,
+            "heureFin":23
+       
+        },      {
+        
+            "duree_hygrometrie":6,
+            "taux_hygrometrie_max":40,
+            "taux_hygrometrie_min":20,
+            "heureDebut":10,
+            "heureFin":15
+       
+        }
+     
+        ]
+
+</th>
+</tr>
+       
 </table>
 
 
@@ -548,26 +648,31 @@ get
 {
     "code": 0,
     "msg": "reussi",
-    "data": {
-        "id": 1,
-        "moisDebut": 1,
-        "moisFin": 12,
-        "mode": "horaire",
-        "duree_hygrometrie": 0,
-        "pulverisationheure": [
-            {
-                "id": 1,
-                "heure": 0,
-                "duree": 0
-            },
-            {
-                "id": 2,
-                "heure": 0,
-                "duree": 0
-            }
-        ],
-        "taux_hygrometrie_min": 0,
-        "taux_hygrometrie_max": 0
-    }
+    "data": [
+        {
+            "id": 47,
+            "moisDebut": 1,
+            "moisFin": 12,
+            "heureDebut": 10,
+            "heureFin": 15,
+            "mode": "hygrometrie",
+            "duree_hygrometrie": 6,
+            "pulverisationheure": null,
+            "taux_hygrometrie_min": 20,
+            "taux_hygrometrie_max": 40
+        },
+        {
+            "id": 46,
+            "moisDebut": 1,
+            "moisFin": 12,
+            "heureDebut": 16,
+            "heureFin": 23,
+            "mode": "hygrometrie",
+            "duree_hygrometrie": 6,
+            "pulverisationheure": null,
+            "taux_hygrometrie_min": 50,
+            "taux_hygrometrie_max": 90
+        }
+    ]
 }
 ``` 
