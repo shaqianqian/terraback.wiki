@@ -1,9 +1,9 @@
 <a name="top"></a>
-<a href="#getAll">1. recuperer tous les parametres de lumiere</a><br>
-<a href="#add">2. ajouter une ligne de parametre au lumiere</a><br>
-<a href="#UpdateAll">3. modifier tous les parametres de lumiere</a><br>
-<a href="#UpdateTouteLannee">4. modifier tous les parametres de lumiere de toute lannee</a><br>
-<a href="#getEtatLumiere">5. recuperer l'etats et le facon d'etre controle de lumiere</a><br>
+<a href="#getAll">1. recuperer la configuration en mode programmable de lumiere </a><br>
+<a href="#add">2. ajouter une ligne de parametre au lumiere (pas important)</a><br>
+<a href="#UpdateAll">3. modifier toute la  configuration de lumiere</a><br>
+<a href="#UpdateTouteLannee">4. modifier toute la configuration de lumiere de toute lannee</a><br>
+<a href="#getEtatLumiere">5. recuperer l'etats et le facon d'etre controle de lumiere(manuellement ou programmablement, eteindre ou allumer)</a><br>
 <a href="#changeControleInterrupteur">6. changer le facon de controler le lumiere(manuellement ou programmablement)</a><br>
 <a href="#changeEtatInterrupteurManuellement">7. change l'etat de lumiere quand il est controle manuellement</a><br>
 
@@ -101,6 +101,8 @@ post
     }
 }
 ``` 
+<a href="#top">comme back to catalogue</a><br>
+
 <a name="updateAll"></a>
 
 #### URL  
