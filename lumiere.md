@@ -1,6 +1,6 @@
 <a name="top"></a>
 <a href="#getAll">1. recuperer la configuration en mode programmable de lumiere </a><br>
-<a href="#add">2. ajouter une ligne de parametre au lumiere (pas important)</a><br>
+<a href="#add">2. ajouter une ligne de configuration au lumiere (pas important)</a><br>
 <a href="#UpdateAll">3. modifier toute la  configuration de lumiere</a><br>
 <a href="#UpdateTouteLannee">4. modifier toute la configuration de lumiere de toute lannee</a><br>
 <a href="#getEtatLumiere">5. recuperer l'etats et le facon d'etre controle de lumiere(manuellement ou programmablement, eteindre ou allumer)</a><br>
