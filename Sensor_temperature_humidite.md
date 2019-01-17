@@ -1,15 +1,15 @@
 <a name="top"></a>
 
 
-<a href="#getCurrentParametre">7. recuperer les donnees les plus recentes pour les graphes</a><br>
-<a href="#getParametres">8. recuperer les donnees de tous les sensors pour les graphes</a><br>
-<a href="#getParametresbyid">9. recuperer les donnees d'un sensor </a><br>
-<a href="#getParametresUneSemaine">10. recuperer les donnees d'une semaine </a><br>
-<a href="#getTemperaturesUneSemaine">11. recuperer les donnees de temperatures d'une semaine </a><br>
-<a href="#getHumiditeUneSemaine">12. recuperer les donnees d'humidite d'une semaine </a><br>
-<a href="#getParametresUnMois">13. recuperer les donnees d'un mois </a><br>
-<a href="#getTemperaturesUnMois">14. recuperer les donnees de temperature d'un mois </a><br>
-<a href="#getHumiditeUnMois">15. recuperer les donnees d'humidite d'un mois </a><br>
+<a href="#getCurrentParametre">1. recuperer les donnees les plus recentes pour les graphes</a><br>
+<a href="#getParametres">2. recuperer les donnees de tous les sensors pour les graphes</a><br>
+<a href="#getParametresbyid">3. recuperer les donnees d'un sensor </a><br>
+<a href="#getParametresUneSemaine">4. recuperer les donnees d'une semaine </a><br>
+<a href="#getTemperaturesUneSemaine">5. recuperer les donnees de temperatures d'une semaine </a><br>
+<a href="#getHumiditeUneSemaine">6. recuperer les donnees d'humidite d'une semaine </a><br>
+<a href="#getParametresUnMois">7. recuperer les donnees d'un mois </a><br>
+<a href="#getTemperaturesUnMois">8. recuperer les donnees de temperature d'un mois </a><br>
+<a href="#getHumiditeUnMois">9. recuperer les donnees d'humidite d'un mois </a><br>
 
 
 ---  
