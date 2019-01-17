@@ -1,17 +1,17 @@
 <a name="top"></a>
-<a href="#getAll">1. recuperer tous les parametres de chauffage</a><br>
-<a href="#add">2. ajouter une ligne de parametre au chauffage</a><br>
-<a href="#UpdateAll">3. modifier tous les parametres de chauffage</a><br>
-<a href="#UpdateTouteLannee">4. modifier tous les parametres de chauffage pour toute annee</a><br>
+<a href="#getAll">1. recuperer la configuration en mode programmable du chauffage</a><br>
+<a href="#add">2. recuperer la configuration en mode programmable du chauffage</a><br>
+<a href="#UpdateAll">3. modifier toute la configuration du chauffage</a><br>
+<a href="#UpdateTouteLannee">4. modifier toute la configuration du chauffage pour toute l'annee</a><br>
 <a href="#getEtatChauffage">5. recuperer l'etats et le facon d'etre controle de chauffage</a><br>
-<a href="#changeControleInterrupteur">6. changer le facon de controler le chauffage(manuellement ou programmablement)</a><br>
-<a href="#changeEtatInterrupteurManuellement">7. change l'etat de chauffage quand il est controle manuellement</a><br>
+<a href="#changeControleInterrupteur">6. changer la facon de controler le chauffage(manuel ou programmable)</a><br>
+<a href="#changeEtatInterrupteurManuellement">7. change l'etat du chauffage quand il est controle manuellement</a><br>
 
 <a name="getAll"></a>
 #### URL  
 /terrarium/chauffage/getAll  
 #### Utilisation
-recuperer tous les parametres de chauffage
+recuperer la configuration en mode programmable du chauffage
 #### Type de request
 get
 #### Parametre de request
@@ -52,13 +52,14 @@ null
     ]
 }
 ``` 
+<a href="#top">comme back to catalogue</a><br>
 
 <a name="add"></a>
 
 #### URL  
 /terrarium/chauffage/add   
 #### Utilisation
-ajouter une ligne de parametre au chauffage
+recuperer la configuration en mode programmable du chauffage
 #### Type de request
 post
 #### Parametre de request
@@ -111,12 +112,14 @@ post
     }
 }
 ``` 
+<a href="#top">comme back to catalogue</a><br>
+
 <a name="updateAll"></a>
 
 #### URL  
 /terrarium/chauffage/UpdateAll
 #### Utilisation
-modifier tous les parametres de chauffage
+odifier toute la configuration du chauffage
 #### Type de request
 post
 #### Parametre de request
@@ -203,12 +206,14 @@ post
 }
 ``` 
 
+<a href="#top">comme back to catalogue</a><br>
+
 <a name="UpdateTouteLannee"></a>
 
 #### URL  
 /terrarium/chauffage/UpdateTouteLannee
 
-modifier tous les parametres de toute l'annee de chauffage
+modifier toute la configuration du chauffage pour toute l'annee
 
 #### Type de request
 get
@@ -263,8 +268,10 @@ get
 
 #### URL  
 /terrarium/chauffage/getEtatChauffage
+
 #### Utilisation
 recuperer l'etats et le facon d'etre controle de chauffage
+
 #### Type de request
 get
 #### Parametre de request
@@ -282,13 +289,14 @@ null
     }
 }
 ``` 
+<a href="#top">comme back to catalogue</a><br>
 
 <a name="changeControleInterrupteur"></a>
 
 #### URL  
 /terrarium/chauffage/changeControleInterrupteur
 #### Utilisation
-changer le facon de controler le chauffage(manuellement ou programmablement)
+changer la facon de controler le chauffage(manuel ou programmable)
 #### Type de request
 get
 #### Parametre de request
@@ -308,13 +316,14 @@ null
     }
 }
 ``` 
+<a href="#top">comme back to catalogue</a><br>
 
 <a name="changeEtatInterrupteurManuellement"></a>
 
 #### URL  
 /terrarium/chauffage/changeEtatInterrupteurManuellement
 #### Utilisation
-change l'etat de chauffage quand il est controle manuellement
+change l'etat du chauffage quand il est controle manuellement
 #### Type de request
 get
 #### Parametre de request
@@ -334,3 +343,4 @@ null
     }
 }
 ``` 
+<a href="#top">comme back to catalogue</a><br>
