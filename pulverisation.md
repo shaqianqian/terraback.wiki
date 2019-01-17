@@ -404,7 +404,7 @@ post
 
 ``` json
 
-            [
+                       [
         {
             "moisDebut": 1,
             "moisFin": 3,
@@ -415,7 +415,7 @@ post
             "heureFin":23
        
         },      {
-            "moisDebut": 3,
+            "moisDebut": 4,
             "moisFin": 8,
             "duree_hygrometrie":6,
             "taux_hygrometrie_max":40,
