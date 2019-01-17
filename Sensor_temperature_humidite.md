@@ -1,19 +1,19 @@
 <a name="top"></a>
-<a href="#getAll">1. recuperer tous les parametres de terrarium</a><br>
-<a href="#add">2. ajouter une ligne de parametre au terrarium</a><br>
-<a href="#update">3. modifier une ligne de parametre au terrarium</a><br>
-<a href="#delete">4. supprime une ligne de parametre au terrarium</a><br>
-<a href="#getCurrentTemperaturesVO">5. recuperer les temperatures recentes, maximal et minimal</a><br>
-<a href="#getCurrentHumiditesVO">6. recuperer les humidites recentes, maximal et minimal</a><br>
-<a href="#getCurrentParametre">7. recuperer les donnees les plus recents pour les graphe</a><br>
-<a href="#getParametres">8. recuperer les donnees de tous les sensors pour les graphe</a><br>
+<a href="#getAll">1. recuperer tous les parametres du terrarium(humidite et temperature)</a><br>
+<a href="#add">2. ajouter une ligne de parametre au terrarium(pas important)</a><br>
+<a href="#update">3. modifier une ligne de parametre au terrarium(pas important)</a><br>
+<a href="#delete">4. supprime une ligne de parametre au terrarium(pas important)</a><br>
+<a href="#getCurrentTemperaturesVO">5. recuperer les temperatures recentes, maximale et minimale</a><br>
+<a href="#getCurrentHumiditesVO">6. recuperer les humidites recentes, maximale et minimale</a><br>
+<a href="#getCurrentParametre">7. recuperer les donnees les plus recentes pour les graphes</a><br>
+<a href="#getParametres">8. recuperer les donnees de tous les sensors pour les graphes</a><br>
 <a href="#getParametresbyid">9. recuperer les donnees d'un sensor </a><br>
-<a href="#getParametresUneSemaine">10. recuperer les donnes d'une semaine </a><br>
-<a href="#getTemperaturesUneSemaine">11. recuperer les donnes de temperatures d'une semaine </a><br>
-<a href="#getHumiditeUneSemaine">12. recuperer les donnes de humidites d'une semaine </a><br>
-<a href="#getParametresUnMois">13. recuperer les donnes d'un mois </a><br>
-<a href="#getTemperaturesUnMois">14. recuperer les donnes de temperatures d'un mois </a><br>
-<a href="#getHumiditeUnMois">15. recuperer les donnes de humidites d'un mois </a><br>
+<a href="#getParametresUneSemaine">10. recuperer les donnees d'une semaine </a><br>
+<a href="#getTemperaturesUneSemaine">11. recuperer les donnees de temperatures d'une semaine </a><br>
+<a href="#getHumiditeUneSemaine">12. recuperer les donnees d'humidite d'une semaine </a><br>
+<a href="#getParametresUnMois">13. recuperer les donnees d'un mois </a><br>
+<a href="#getTemperaturesUnMois">14. recuperer les donnees de temperature d'un mois </a><br>
+<a href="#getHumiditeUnMois">15. recuperer les donnees d'humidite d'un mois </a><br>
 
 
 
