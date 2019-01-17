@@ -15,7 +15,7 @@
 <a name="getCurrentParametre"></a>
 
 #### URL 
-/terrarium/terrarium/getCurrentParametre
+/terrarium/getCurrentParametre
 #### Utilisation
 recuperer les donnees les plus recents pour la graphe
 #### Type de request
