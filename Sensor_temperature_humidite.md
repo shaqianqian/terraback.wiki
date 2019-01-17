@@ -1,6 +1,4 @@
 <a name="top"></a>
-
-
 <a href="#getCurrentParametre">1. recuperer les donnees les plus recentes pour les graphes</a><br>
 <a href="#getParametres">2. recuperer les donnees de tous les sensors pour les graphes</a><br>
 <a href="#getParametresbyid">3. recuperer les donnees d'un sensor </a><br>
