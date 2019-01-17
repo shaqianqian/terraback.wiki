@@ -1,6 +1,6 @@
 <a name="top"></a>
 <a href="#getAll">1. recuperer la configuration en mode programmable du chauffage</a><br>
-<a href="#add">2. recuperer la configuration en mode programmable du chauffage</a><br>
+<a href="#add">2. ajouter une ligne de configuration pour le chauffage(pas important)</a><br>
 <a href="#UpdateAll">3. modifier toute la configuration du chauffage</a><br>
 <a href="#UpdateTouteLannee">4. modifier toute la configuration du chauffage pour toute l'annee</a><br>
 <a href="#getEtatChauffage">5. recuperer l'etats et le facon d'etre controle de chauffage</a><br>
