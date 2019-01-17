@@ -46,6 +46,7 @@ null
     ]
 }
 ``` 
+<a href="#top">comme back to catalogue</a><br>
 
 <a name="add"></a>
 
@@ -195,6 +196,7 @@ post
     ]
 }
 ``` 
+<a href="#top">comme back to catalogue</a><br>
 
 <a name="UpdateTouteLannee"></a>
 
@@ -262,6 +264,7 @@ post
     ]
 }
 ``` 
+<a href="#top">comme back to catalogue</a><br>
 
 <a name="getEtatLumiere"></a>
 
@@ -310,6 +313,7 @@ null
     }
 }
 ``` 
+<a href="#top">comme back to catalogue</a><br>
 
 <a name="changeEtatInterrupteurManuellement"></a>
 
@@ -336,3 +340,4 @@ null
     }
 }
 ``` 
+<a href="#top">comme back to catalogue</a><br>
