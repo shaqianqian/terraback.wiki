@@ -216,7 +216,7 @@ post
 modifier toute la configuration du chauffage pour toute l'annee
 
 #### Type de request
-get
+post
 #### Parametre de request
 
 <table>
@@ -228,21 +228,39 @@ get
             <th>exemple</th>
         </tr>
         <tr>
-            <th>max</th>
-            <th>key:double</th>
+            <th> List "Chauffage" </th>
+            <th>Json</th>
             <th>oui</th>
-            <th>le max de temperature</th>
-            <th>"max":40</th>
- </tr><tr>
-           <th>min</th>
-            <th>key:double</th>
-            <th>oui</th>
-            <th>le min de temperature</th>
-            <th>"min":30</th>
-</tr>
+            <th>Object de chauffage</th>
+            <th>
+
+``` json
+ [
+  {"max":46,
+      "min":42,
+      "moisDebut":4,
+      "moisFin":12,
+      "heureDebut":5,
+      "heureFin":20
+  },{"max":40,
+      "min":30,
+      "moisDebut":1,
+      "moisFin":3,
+      "heureDebut":5,
+      "heureFin":10},
+ {"max":40,
+      "min":30,
+      "moisDebut":11,
+      "moisFin":12,
+      "heureDebut":15,
+      "heureFin":20
+		
+ }
+]
+``` 
+</th></tr>
        
 </table>
-
 
 
 #### exemple de valeurs retournés en JSON
