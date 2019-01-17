@@ -238,22 +238,13 @@ post
  [
   {"max":46,
       "min":42,
-      "moisDebut":4,
-      "moisFin":12,
       "heureDebut":5,
       "heureFin":20
-  },{"max":40,
+  },
+ {"max":35,
       "min":30,
-      "moisDebut":1,
-      "moisFin":3,
-      "heureDebut":5,
-      "heureFin":10},
- {"max":40,
-      "min":30,
-      "moisDebut":11,
-      "moisFin":12,
-      "heureDebut":15,
-      "heureFin":20
+      "heureDebut":21,
+      "heureFin":23
 		
  }
 ]
