@@ -59,7 +59,7 @@ null
 #### URL  
 /terrarium/chauffage/add   
 #### Utilisation
-recuperer la configuration en mode programmable du chauffage
+ajouter une ligne de configuration pour le chauffage(pas important)
 #### Type de request
 post
 #### Parametre de request
