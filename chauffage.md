@@ -119,7 +119,7 @@ post
 #### URL  
 /terrarium/chauffage/UpdateAll
 #### Utilisation
-odifier toute la configuration du chauffage
+modifier toute la configuration du chauffage
 #### Type de request
 post
 #### Parametre de request
