@@ -1,17 +1,17 @@
 <a name="top"></a>
-<a href="#getAll">1. recuperer la configuration en mode programmable de lumiere </a><br>
-<a href="#add">2. ajouter une ligne de configuration au lumiere (pas important)</a><br>
-<a href="#UpdateAll">3. modifier toute la  configuration de lumiere</a><br>
-<a href="#UpdateTouteLannee">4. modifier toute la configuration de lumiere de toute lannee</a><br>
-<a href="#getEtatLumiere">5. recuperer l'etats et le facon d'etre controle de lumiere(manuellement ou programmablement, eteindre ou allumer)</a><br>
-<a href="#changeControleInterrupteur">6. changer le facon de controler le lumiere(manuellement ou programmablement)</a><br>
-<a href="#changeEtatInterrupteurManuellement">7. change l'etat de lumiere quand il est controle manuellement</a><br>
+<a href="#getAll">1. recuperer la configuration en mode programmable de la lumiere </a><br>
+<a href="#add">2. ajouter une ligne de configuration pour la lumiere (pas important)</a><br>
+<a href="#UpdateAll">3. modifier toute la configuration de la lumiere</a><br>
+<a href="#UpdateTouteLannee">4. modifier toute la configuration de la lumiere pour toute l'annee</a><br>
+<a href="#getEtatLumiere">5. recuperer l'etat et la facon de controler la lumiere(manuel ou programmable, eteindre ou allumer)</a><br>
+<a href="#changeControleInterrupteur">6. changer la facon de controler la lumiere(manuel ou programmable)</a><br>
+<a href="#changeEtatInterrupteurManuellement">7. change l'etat de la lumiere quand il est controle manuellement</a><br>
 
 <a name="getAll"></a>
 #### URL  
 /terrarium/lumiere/getAll  
 #### Utilisation
-recuperer tous les parametres de lumiere
+recuperer la configuration en mode programmable de la lumiere
 #### Type de request
 get
 #### Parametre de request
@@ -53,7 +53,7 @@ null
 #### URL  
 /terrarium/lumiere/add   
 #### Utilisation
-ajouter une ligne de parametre au lumiere
+ajouter une ligne de configuration pour la lumiere (pas important)
 #### Type de request
 post
 #### Parametre de request
@@ -108,7 +108,7 @@ post
 #### URL  
 /terrarium/lumiere/UpdateAll
 #### Utilisation
-modifier tous les parametres de lumiere
+modifier toute la configuration de la lumiere
 #### Type de request
 post
 #### Parametre de request
@@ -205,7 +205,7 @@ post
 #### URL  
 /terrarium/lumiere/UpdateTouteLannee
 
-modifier tous les parametres de toute l'annee de la lumiere
+modifier toute la configuration de la lumiere pour toute l'annee
 
 #### Type de request
 post
@@ -273,7 +273,7 @@ post
 #### URL  
 /terrarium/lumiere/getEtatLumiere
 #### Utilisation
-recuperer l'etats et le facon d'etre controle de lumiere
+recuperer l'etat et la facon de controler la lumiere(manuel ou programmable, eteindre ou allumer)
 #### Type de request
 get
 #### Parametre de request
@@ -297,7 +297,7 @@ null
 #### URL  
 /terrarium/lumiere/changeControleInterrupteur
 #### Utilisation
-changer le facon de controler le lumiere(manuellement ou programmablement)
+changer la facon de controler la lumiere(manuel ou programmable)
 #### Type de request
 get
 #### Parametre de request
@@ -322,7 +322,7 @@ null
 #### URL  
 /terrarium/lumiere/changeEtatInterrupteurManuellement
 #### Utilisation
-change l'etat de lumiere quand il est controle manuellement
+change l'etat de la lumiere quand il est controle manuellement
 #### Type de request
 get
 #### Parametre de request
