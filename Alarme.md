@@ -1,5 +1,6 @@
 <a name="top"></a>
-<a href="#configNotification">1. Configurer les limites pour la configuration(temperature et hygrometrie) </a><br>
+<a href="#configNotification">1. Configurer les limites pour la configuration(temperature et hygrometrie) </a>
+<a href="#getConfigNotification">2. Obtenir la configuration pour la notification(temperature et hygrometrie) </a><br>
 
 
 <a name="configNotification"></a>
@@ -75,6 +76,44 @@ post
             "min": 70,
             "max": 95,
             "variation": 10,
+            "duree": 30,
+            "message": "Bonjour, votre hygrometrie de terrarium est pas normal"
+        }
+    ]
+}
+``` 
+
+<a name="getConfigNotification"></a>
+
+#### URL  
+/terrarium/alarme/getConfigNotification
+#### Utilisation
+Obtenir la configuration pour la notification(temperature et hygrometrie) 
+#### Type de request
+get
+#### Parametre de request
+null
+#### exemple de valeurs retournés en JSON
+``` json
+{
+    "code": 0,
+    "msg": "reussi",
+    "data": [
+        {
+            "id": 5,
+            "type": "temperature",
+            "min": 20,
+            "max": 50,
+            "variation": 30,
+            "duree": 30,
+            "message": "Bonjour, votre temperature de terrarium est pas normal"
+        },
+        {
+            "id": 6,
+            "type": "hygrometrie",
+            "min": 50,
+            "max": 80,
+            "variation": 30,
             "duree": 30,
             "message": "Bonjour, votre hygrometrie de terrarium est pas normal"
         }
