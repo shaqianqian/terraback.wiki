@@ -27,7 +27,7 @@ post
             <th>Object de lumiere</th>
             <th>
 
-``` json
+
 [
     {
         "duree": 30,
@@ -46,7 +46,8 @@ post
         "message": "Bonjour, votre hygrometrie de terrarium est pas normal"
     }
 ]
-``` 
+
+
 </th></tr>
        
 </table>
