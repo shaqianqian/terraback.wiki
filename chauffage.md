@@ -140,11 +140,11 @@ post
             <th>
 
 ``` json
- [
+  [
   {"max":46,
       "min":42,
       "moisDebut":4,
-      "moisFin":12,
+      "moisFin":10,
       "heureDebut":5,
       "heureFin":20
   },{"max":40,
@@ -158,7 +158,7 @@ post
       "moisDebut":11,
       "moisFin":12,
       "heureDebut":15,
-      "heureFin":20
+      "heureFin":23
 		
  }
 ]
@@ -176,16 +176,16 @@ post
     "msg": "reussi",
     "data": [
         {
-            "id": 38,
-            "moisDebut": 11,
-            "moisFin": 12,
-            "heureDebut": 15,
+            "id": 1,
+            "moisDebut": 4,
+            "moisFin": 10,
+            "heureDebut": 5,
             "heureFin": 20,
-            "min": 30,
-            "max": 40
+            "min": 42,
+            "max": 46
         },
         {
-            "id": 37,
+            "id": 2,
             "moisDebut": 1,
             "moisFin": 3,
             "heureDebut": 5,
@@ -194,13 +194,13 @@ post
             "max": 40
         },
         {
-            "id": 36,
-            "moisDebut": 4,
+            "id": 3,
+            "moisDebut": 11,
             "moisFin": 12,
-            "heureDebut": 5,
-            "heureFin": 20,
-            "min": 42,
-            "max": 46
+            "heureDebut": 15,
+            "heureFin": 23,
+            "min": 30,
+            "max": 40
         }
     ]
 }
