@@ -42,7 +42,25 @@ changer la mode de controle en pulverisation
 get
 #### Parametre de request
 
-null
+<table>
+        <tr>
+            <th>nom de parametre</th>
+            <th>type</th>
+            <th>obligatoire</th>
+            <th>discription</th>
+            <th>exemple</th>
+        </tr>
+        <tr>
+            <th>Mode</th>
+            <th>name:valeur</th>
+            <th>oui</th>
+            <th>Mode de pulverisation</th>
+            <th> hygrometrie ou horaire
+                </th>
+</tr>
+       
+</table>
+
 
 
 #### exemple de valeurs retournés en JSON
