@@ -15,8 +15,8 @@ Front
 ```
 
 <a name="top"></a>
-<a href="#upload">1.Upload une nouvelle image</a><br>
-<a href="#changeMode">2.Obtenir l'image qu'on a ajoute</a><br>
+<a href="#upload">1. Upload une nouvelle image</a><br>
+<a href="#changeMode">2. Obtenir l'image qu'on a ajoute</a><br>
 
 <a name="upload"></a>
 #### URL  
