@@ -24,7 +24,8 @@ post
 #### Parametre de request
 multipart/form-data
 
-<a name="getImage""></a>
+<a name="getImage"></a>
+
 #### URL  
 /terrarium/getImage"
 #### Utilisation
