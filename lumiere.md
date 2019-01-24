@@ -226,14 +226,10 @@ post
             <th>le max de temperature</th>
             <th> [
         {
-            "moisDebut": 1,
-            "moisFin": 6,
             "heureDebut": 2,
             "heureFin": 10
         },
         {
-            "moisDebut": 1,
-            "moisFin": 6,
             "heureDebut": 12,
             "heureFin": 20
         }
