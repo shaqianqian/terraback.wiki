@@ -1,7 +1,7 @@
 <a name="top"></a>
 <a href="#getMode">1. Recuperer la facon de controler la pulverisation</a><br>
 <a href="#changeMode">2. Changer la mode de controle en pulverisation</a><br>
-<a href="#getAll">3. Recuperer tous les configuration pour pulverisation</a><br>
+<a href="#getAll">3. Recuperer tous les configuration pour pulverisation selon mode</a><br>
 <a href="#getConfigurationHoraire">4. Recuperer la configuration en mode horaire pour pulverisation</a><br>
 <a href="#getConfigurationHygrometrie">5. Recuperer la configuration en mode hygrometrie pour pulverisation</a><br>
 <a href="#configurermodehoraire">6. configurer la pulverisation en mode horaire</a><br>
@@ -174,7 +174,7 @@ null
 #### URL  
 /terrarium/pulverisation/getAll
 #### Utilisation
-Recuperer tous les  configurations pour pulverisation
+Recuperer tous les  configurations pour pulverisation selon son mode
 #### Type de request
 get
 #### Parametre de request
@@ -186,109 +186,75 @@ null
     "msg": "reussi",
     "data": [
         {
+            "id": 48,
+            "moisDebut": 1,
+            "moisFin": 5,
+            "heureDebut": 0,
+            "heureFin": 0,
             "mode": "horaire",
-            "pulverisationList": [
+            "duree_hygrometrie": 0,
+            "pulverisationheure": [
                 {
-                    "id": 48,
-                    "moisDebut": 1,
-                    "moisFin": 5,
-                    "heureDebut": 0,
-                    "heureFin": 0,
-                    "mode": "horaire",
-                    "duree_hygrometrie": 0,
-                    "pulverisationheure": [
-                        {
-                            "id": 98,
-                            "heure": 17,
-                            "duree": 17
-                        },
-                        {
-                            "id": 97,
-                            "heure": 16,
-                            "duree": 11
-                        },
-                        {
-                            "id": 96,
-                            "heure": 15,
-                            "duree": 8
-                        },
-                        {
-                            "id": 95,
-                            "heure": 10,
-                            "duree": 6
-                        },
-                        {
-                            "id": 94,
-                            "heure": 23,
-                            "duree": 6
-                        },
-                        {
-                            "id": 93,
-                            "heure": 22,
-                            "duree": 5
-                        }
-                    ],
-                    "taux_hygrometrie_min": 0,
-                    "taux_hygrometrie_max": 0
+                    "id": 98,
+                    "heure": 17,
+                    "duree": 17
                 },
                 {
-                    "id": 49,
-                    "moisDebut": 6,
-                    "moisFin": 9,
-                    "heureDebut": 0,
-                    "heureFin": 0,
-                    "mode": "horaire",
-                    "duree_hygrometrie": 0,
-                    "pulverisationheure": [
-                        {
-                            "id": 101,
-                            "heure": 7,
-                            "duree": 3
-                        },
-                        {
-                            "id": 100,
-                            "heure": 3,
-                            "duree": 3
-                        },
-                        {
-                            "id": 99,
-                            "heure": 1,
-                            "duree": 1
-                        }
-                    ],
-                    "taux_hygrometrie_min": 0,
-                    "taux_hygrometrie_max": 0
+                    "id": 97,
+                    "heure": 16,
+                    "duree": 11
+                },
+                {
+                    "id": 96,
+                    "heure": 15,
+                    "duree": 8
+                },
+                {
+                    "id": 95,
+                    "heure": 10,
+                    "duree": 6
+                },
+                {
+                    "id": 94,
+                    "heure": 23,
+                    "duree": 6
+                },
+                {
+                    "id": 93,
+                    "heure": 22,
+                    "duree": 5
                 }
-            ]
+            ],
+            "taux_hygrometrie_min": 0,
+            "taux_hygrometrie_max": 0
         },
         {
-            "mode": "hygrometrie",
-            "pulverisationList": [
+            "id": 49,
+            "moisDebut": 6,
+            "moisFin": 9,
+            "heureDebut": 0,
+            "heureFin": 0,
+            "mode": "horaire",
+            "duree_hygrometrie": 0,
+            "pulverisationheure": [
                 {
-                    "id": 47,
-                    "moisDebut": 1,
-                    "moisFin": 12,
-                    "heureDebut": 10,
-                    "heureFin": 15,
-                    "mode": "hygrometrie",
-                    "duree_hygrometrie": 6,
-                    "pulverisationheure": [],
-                    "taux_hygrometrie_min": 20,
-                    "taux_hygrometrie_max": 40
+                    "id": 101,
+                    "heure": 7,
+                    "duree": 3
                 },
                 {
-                    "id": 46,
-                    "moisDebut": 1,
-                    "moisFin": 12,
-                    "heureDebut": 16,
-                    "heureFin": 23,
-                    "mode": "hygrometrie",
-                    "duree_hygrometrie": 6,
-                    "pulverisationheure": [],
-                    "taux_hygrometrie_min": 50,
-                    "taux_hygrometrie_max": 90
+                    "id": 100,
+                    "heure": 3,
+                    "duree": 3
+                },
+                {
+                    "id": 99,
+                    "heure": 1,
+                    "duree": 1
                 }
-            ]
+            ],
+            "taux_hygrometrie_min": 0,
+            "taux_hygrometrie_max": 0
         }
     ]
 }
