@@ -267,7 +267,7 @@ post
 <a name="getEtatLumiere"></a>
 
 #### URL  
-/terrarium/lumiere/getEtatLumiere
+/terrarium/lumiere/getEtat
 #### Utilisation
 recuperer l'etat et la facon de controler la lumiere(manuel ou programmable, eteindre ou allumer)
 #### Type de request
