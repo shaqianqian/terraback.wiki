@@ -286,7 +286,7 @@ post
 <a name="getEtatChauffage"></a>
 
 #### URL  
-/terrarium/chauffage/getEtatChauffage
+/terrarium/chauffage/getEtat
 
 #### Utilisation
 recuperer l'etats et le facon d'etre controle de chauffage
