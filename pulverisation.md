@@ -351,7 +351,8 @@ post
 [
         {
             "moisDebut": 1,
-            "moisFin": 5,
+            "moisFin": 5, 
+            "mode":"horaire",
             "pulverisationheure": [
                 {
                     "heure":22,
@@ -384,6 +385,7 @@ post
           {
             "moisDebut": 6,
             "moisFin": 9,
+            "mode":"horaire",
             "pulverisationheure": [
                 {
                     "heure": 1,
@@ -418,6 +420,7 @@ post
         {
             "moisDebut": 1,
             "moisFin": 3,
+            "mode":"hygrometrie",
             "duree_hygrometrie":6,
             "taux_hygrometrie_max":90,
             "taux_hygrometrie_min":50,
@@ -427,6 +430,7 @@ post
         },      {
             "moisDebut": 4,
             "moisFin": 8,
+            "mode":"hygrometrie",
             "duree_hygrometrie":6,
             "taux_hygrometrie_max":40,
             "taux_hygrometrie_min":20,
@@ -437,6 +441,7 @@ post
         ,      {
             "moisDebut": 9,
             "moisFin": 12,
+            "mode":"hygrometrie",
             "duree_hygrometrie":6,
             "taux_hygrometrie_max":40,
             "taux_hygrometrie_min":20,
