@@ -41,7 +41,7 @@ null
 changer la mode de controle en pulverisation
 
 #### Type de request
-get
+post
 #### Parametre de request
 
 <table>
