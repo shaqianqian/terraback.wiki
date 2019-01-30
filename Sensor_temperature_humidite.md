@@ -78,7 +78,7 @@ get
             <th>quantite</th>
             <th>key:int</th>
             <th>non</th>
-            <th>vous voulez obtenir combien de donnees ,default est 6</th>
+            <th>vous voulez obtenir combien de donnees ,default est 15</th>
             <th>"quantite":10</th>
         </tr>
   
@@ -198,7 +198,7 @@ get
             <th>quantite</th>
             <th>int</th>
             <th>non</th>
-            <th>vous voulez obtenir combien de donnees ,default est 6</th>
+            <th>vous voulez obtenir combien de donnees ,default est 15</th>
             <th>"quantite":10</th>
         </tr>
   
@@ -268,7 +268,7 @@ get
             <th>quantite</th>
             <th>key:int</th>
             <th>non</th>
-            <th>vous voulez obtenir combien de donnees ,default est 6</th>
+            <th>vous voulez obtenir combien de donnees ,default est 15</th>
             <th>"quantite":10</th>
         </tr>
   
