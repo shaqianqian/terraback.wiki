@@ -3,7 +3,7 @@
 <a href="#getEmail">2. Obtenir l'email de utilisateur </a><br>
 <a href="#configNotification">3. Configurer les limites pour la configuration(temperature et hygrometrie) </a><br>
 <a href="#getConfigNotification">4. Obtenir la configuration pour la notification(temperature et hygrometrie) </a><br>
-
+<a href="#detail">5. les details sur la configuration de notification </a><br>
 
 <a name="configProfil"></a>
 
@@ -184,4 +184,69 @@ post
         }
     ]
 }
+``` 
+
+
+<br><br><br>
+
+<a name="detail"></a>
+#### Detaill
+Pour la configuration de configuration, on utilise paramtre type pour distinguer temperature et hygrometrie
+
+##### 1.Configurer la temperature et hygrometrie en meme temps
+
+``` json
+
+[
+    {
+        "duree": 30,
+        "max": 50,
+        "min": 20,
+        "type": "temperature",
+        "variation": 10,
+        "message": "Bonjour, votre temperature de terrarium est pas normal"
+    },
+    {
+        "duree": 30,
+        "max": 95,
+        "min": 70,
+        "type": "hygrometrie",
+        "variation": 10,
+        "message": "Bonjour, votre hygrometrie de terrarium est pas normal"
+    }
+]
+
+``` 
+
+
+##### 2.Configurer la temperature, la configuration de hygrometrie ne change pas
+
+``` json 
+
+[
+    {
+        "duree": 30,
+        "max": 50,
+        "min": 20,
+        "type": "temperature",
+        "variation": 10,
+        "message": "Bonjour, votre temperature de terrarium est pas normal"
+    }
+]
+Configurer la hygrometrie, la configuration de temperature ne change pas 
+   [ {
+        "duree": 30,
+        "max": 95,
+        "min": 70,
+        "type": "hygrometrie",
+        "variation": 10,
+        "message": "Bonjour, votre hygrometrie de terrarium est pas normal"
+    }
+]
+
+``` 
+
+##### 3. Change pas la configuration
+``` json
+[ ]
 ``` 
