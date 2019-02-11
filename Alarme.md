@@ -1,16 +1,18 @@
 <a name="top"></a>
-<a href="#configNotification">1. Configurer les limites pour la configuration(temperature et hygrometrie) </a><br>
-<a href="#getConfigNotification">2. Obtenir la configuration pour la notification(temperature et hygrometrie) </a><br>
+<a href="#configProfil">1. Configurer l'email de utilisateur </a><br>
+<a href="#getEmail">2. Obtenir l'email de utilisateur </a><br>
+<a href="#configNotification">3. Configurer les limites pour la configuration(temperature et hygrometrie) </a><br>
+<a href="#getConfigNotification">4. Obtenir la configuration pour la notification(temperature et hygrometrie) </a><br>
 
 
-<a name="configNotification"></a>
+<a name="configProfil"></a>
 
 #### URL  
-/terrarium/alarme/configNotification
+/terrarium/alarme/configProfil
 #### Utilisation
-Configurer les limites pour la configuration(temperature et hygrometrie) 
+Configurer l'email de utilisateur
 #### Type de request
-post
+get
 #### Parametre de request
 
 <table>
@@ -22,35 +24,12 @@ post
             <th>exemple</th>
         </tr>
         <tr>
-            <th> List "Alarme" </th>
-            <th>Json</th>
+            <th> email </th>
+            <th>nom:string</th>
             <th>oui</th>
-            <th>Object de lumiere</th>
-            <th>
-
-
-[
-    {
-        "duree": 30,
-        "max": 50,
-        "min": 20,
-        "type": "temperature",
-        "variation": 10,
-        "message": "Bonjour, votre temperature de terrarium est pas normal"
-    },
-    {
-        "duree": 30,
-        "max": 95,
-        "min": 70,
-        "type": "hygrometrie",
-        "variation": 10,
-        "message": "Bonjour, votre hygrometrie de terrarium est pas normal"
-    }
-]
-
-
-</th></tr>
-       
+            <th>l'email d'utilisateur</th>
+            <th>email:451134922@qq.com</th>
+        </tr>
 </table>
 
 
@@ -60,26 +39,34 @@ post
 {
     "code": 0,
     "msg": "reussi",
-    "data": [
-        {
-            "id": 1,
-            "type": "temperature",
-            "min": 20,
-            "max": 50,
-            "variation": 10,
-            "duree": 30,
-            "message": "Bonjour, votre temperature de terrarium est pas normal"
-        },
-        {
-            "id": 2,
-            "type": "hygrometrie",
-            "min": 70,
-            "max": 95,
-            "variation": 10,
-            "duree": 30,
-            "message": "Bonjour, votre hygrometrie de terrarium est pas normal"
-        }
-    ]
+    "data": {
+        "id": 1,
+        "email": "451134922@qq.com"
+    }
+}
+``` 
+
+
+<a name="configProfil"></a>
+
+#### URL  
+/terrarium/alarme/configProfil
+#### Utilisation
+Configurer les limites pour la configuration(temperature et hygrometrie) 
+#### Type de request
+get
+#### Parametre de request
+null
+
+#### exemple de valeurs retournés en JSON
+``` json
+{
+    "code": 0,
+    "msg": "reussi",
+    "data": {
+        "id": 1,
+        "email": "451134922@qq.com"
+    }
 }
 ``` 
 
